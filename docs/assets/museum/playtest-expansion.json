@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "license_evidence": [
+    {
+      "path": "third_party_assets/museum/licenses/blenderkit-20261113.html",
+      "bytes": 96050,
+      "sha256": "13d6311d354cfb118173093d8650526f0ac8f92c6ef256e5fb31325ce62be652",
+      "download_url": "https://www.blendkit.com/docs/licenses/"
+    }
+  ],
+  "assets": [
+    {
+      "id": "horse_statue",
+      "name": "Horse Statue 01",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/953a5b75-6bef-4c80-9371-9d99a4aa9122/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/horse_statue/source_1k.blend",
+          "bytes": 4042247,
+          "sha256": "d84f480a346af4e7839e157593c40f3576aef155822fb929f5d964699b5941fd",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/2048d8c5-d580-4eb9-b9a7-48d18c1a14e5/",
+          "file_id": "2048d8c5-d580-4eb9-b9a7-48d18c1a14e5"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "953a5b75-6bef-4c80-9371-9d99a4aa9122",
+      "version_id": "d05a9a74-aeac-40cb-a8b0-f0a9ecd0c243",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/horse_statue/source_1k.blend",
+      "triangle_budget": 50000,
+      "target_height_m": 1.8,
+      "runtime_path": "assets/models/museum/horse_statue/horse_statue.glb",
+      "dimensions_m": [
+        1.3337023258209229,
+        0.8820098638534546,
+        1.8000000715255737
+      ],
+      "source_triangles_after_conversion": 22388,
+      "collision_dimensions_m": [
+        1.3337023258209229,
+        0.8820098638534546,
+        1.8000000715255737
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Removed unused source morph targets before baking static dimensions, preventing glTF from restoring the unscaled basis.",
+        "Uniformly fitted to 1.8 m tall for the court."
+      ],
+      "runtime_sha256": "663bedf3f223919be4a7bc41bc6af6f428493730bade2df44d1f08a29938d22c",
+      "godot": {
+        "dimensions_m": [
+          1.33370232582092,
+          1.80000007152557,
+          0.882009863853455
+        ],
+        "id": "horse_statue",
+        "kind": "model",
+        "triangles": 22388
+      }
+    },
+    {
+      "id": "abstract_sculpture",
+      "name": "Sculpture (Photoscanned)",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/72966943-0918-4f3a-ba1b-95d1eb02e674/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/abstract_sculpture/source_1k.blend",
+          "bytes": 734926,
+          "sha256": "88668f8dad8398a2722311c7dde5d048a5514f4b6e114af2104cc6b2b4685277",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/838753cf-6ff9-449d-9667-33da54c79d0d/",
+          "file_id": "838753cf-6ff9-449d-9667-33da54c79d0d"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Nik Kottmann"
+      ],
+      "asset_base_id": "72966943-0918-4f3a-ba1b-95d1eb02e674",
+      "version_id": "ab067818-416b-4b91-8afe-6715aa05e08e",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/abstract_sculpture/source_1k.blend",
+      "triangle_budget": 50000,
+      "runtime_path": "assets/models/museum/abstract_sculpture/abstract_sculpture.glb",
+      "dimensions_m": [
+        0.796176016330719,
+        0.7942168712615967,
+        1.3293105363845825
+      ],
+      "source_triangles_after_conversion": 4780,
+      "collision_dimensions_m": [
+        0.796176016330719,
+        0.7942168712615967,
+        1.3293105363845825
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "runtime_sha256": "109d05ce21658c4015a1950ffd6726c53775a3ea78a03afbfc1a28f569706228",
+      "godot": {
+        "dimensions_m": [
+          0.796176016330719,
+          1.32931053638458,
+          0.794216871261597
+        ],
+        "id": "abstract_sculpture",
+        "kind": "model",
+        "triangles": 4780
+      }
+    },
+    {
+      "id": "bear_sculpture",
+      "name": "Bear Sculpture (Photoscanned)",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/c4263680-39af-447d-8efb-0efd43cd7077/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/bear_sculpture/source_1k.blend",
+          "bytes": 1189482,
+          "sha256": "f683dfda95d1492561c6e2793be202fec28aba7cf25a466e806c634fa78f215e",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/9753f14f-9d81-43a1-aa46-438df6532d53/",
+          "file_id": "9753f14f-9d81-43a1-aa46-438df6532d53"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Nik Kottmann"
+      ],
+      "asset_base_id": "c4263680-39af-447d-8efb-0efd43cd7077",
+      "version_id": "ed9f6373-c85b-4b69-a57c-d2eaf3124c86",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/bear_sculpture/source_1k.blend",
+      "triangle_budget": 50000,
+      "runtime_path": "assets/models/museum/bear_sculpture/bear_sculpture.glb",
+      "dimensions_m": [
+        1.3185584545135498,
+        0.5639915466308594,
+        0.8701375126838684
+      ],
+      "source_triangles_after_conversion": 14980,
+      "collision_dimensions_m": [
+        1.3185584545135498,
+        0.5639915466308594,
+        0.8701375126838684
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "runtime_sha256": "07dc7f05fb6e049e6c5af343a84dc11e9b6289f59c6898f7ea728538d1f26799",
+      "godot": {
+        "dimensions_m": [
+          1.31855845451355,
+          0.870137512683868,
+          0.563991546630859
+        ],
+        "id": "bear_sculpture",
+        "kind": "model",
+        "triangles": 14980
+      }
+    },
+    {
+      "id": "dali_bench",
+      "name": "Dali bench",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/49196fa5-5233-48c2-be3a-4c65cada0ce9/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Retired from runtime after November 14 playtest; original source and historical provenance retained",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/dali_bench/source_1k.blend",
+          "bytes": 1171690,
+          "sha256": "a7a8f9b6a501cb01687bde41abe90c97a89082d40a39d0fbc11b9286a4545ee3",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/ba1eec28-e40f-44dd-9247-4a13da75cd28/",
+          "file_id": "ba1eec28-e40f-44dd-9247-4a13da75cd28"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Flareworks Studio"
+      ],
+      "asset_base_id": "49196fa5-5233-48c2-be3a-4c65cada0ce9",
+      "version_id": "72d79a86-0e0c-4e7a-b150-47c21868190d",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/dali_bench/source_1k.blend",
+      "triangle_budget": 18000,
+      "portable_materials": true,
+      "fit_dimensions_m": [
+        1.8,
+        0.6,
+        1.05
+      ],
+      "runtime_path": "assets/models/museum/dali_bench/dali_bench.glb",
+      "dimensions_m": [
+        1.7999999523162842,
+        0.6000000238418579,
+        1.0500000715255737
+      ],
+      "source_triangles_after_conversion": 17640,
+      "collision_dimensions_m": [
+        1.7999999523162842,
+        0.6000000238418579,
+        1.0500000715255737
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 18,000-triangle budget; source preserved.",
+        "Fitted source furniture to practical dimensions [1.8, 0.6, 1.05] m before grounding."
+      ],
+      "runtime_sha256": "7cde04c701672345f76681c9b0ad0c10e73eba30643019fd4359152addf57e27",
+      "godot": {
+        "dimensions_m": [
+          1.79999995231628,
+          1.05000007152557,
+          0.600000023841858
+        ],
+        "id": "dali_bench",
+        "kind": "model",
+        "triangles": 17640
+      }
+    },
+    {
+      "id": "antique_ceramic_vase",
+      "name": "Antique Ceramic Vase 01",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/dec67dba-388e-4e8d-ac23-4c87c63e6249/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/antique_ceramic_vase/source_1k.blend",
+          "bytes": 2258982,
+          "sha256": "0a4b6d609f2be135de20812954b38d5cc6e89559cdf737c841d48fc4692d0482",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/8f1c067d-d1e4-4659-8df0-5537ea8786ce/",
+          "file_id": "8f1c067d-d1e4-4659-8df0-5537ea8786ce"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "dec67dba-388e-4e8d-ac23-4c87c63e6249",
+      "version_id": "432b1e90-c2a4-40ba-8449-ecef16972673",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/antique_ceramic_vase/source_1k.blend",
+      "triangle_budget": 50000,
+      "runtime_path": "assets/models/museum/antique_ceramic_vase/antique_ceramic_vase.glb",
+      "dimensions_m": [
+        0.25502997636795044,
+        0.25502994656562805,
+        0.43955305218696594
+      ],
+      "source_triangles_after_conversion": 9408,
+      "collision_dimensions_m": [
+        0.25502997636795044,
+        0.25502994656562805,
+        0.43955305218696594
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "runtime_sha256": "941cc676b70af6af022ed9e5c5164a29899d2bacacc044721e8e44ad23f1a12f",
+      "godot": {
+        "dimensions_m": [
+          0.25502997636795,
+          0.439553052186966,
+          0.255029946565628
+        ],
+        "id": "antique_ceramic_vase",
+        "kind": "model",
+        "triangles": 9408
+      }
+    },
+    {
+      "id": "ceramic_vase_02",
+      "name": "Ceramic Vase 02",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/327f84c7-ddcf-46a9-a726-41cacd90ac85/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/ceramic_vase_02/source_1k.blend",
+          "bytes": 3510484,
+          "sha256": "b640002b37eb4fa2f0f32dbec0147e820256f1205f898542f1433beb09d5105c",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/34b2fb84-b719-40dd-afd0-be850fffc4da/",
+          "file_id": "34b2fb84-b719-40dd-afd0-be850fffc4da"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "327f84c7-ddcf-46a9-a726-41cacd90ac85",
+      "version_id": "dbfa6295-4e7d-4167-be19-3ea0cf3309ed",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/ceramic_vase_02/source_1k.blend",
+      "triangle_budget": 50000,
+      "runtime_path": "assets/models/museum/ceramic_vase_02/ceramic_vase_02.glb",
+      "dimensions_m": [
+        0.21837973594665527,
+        0.21838170289993286,
+        0.30918481945991516
+      ],
+      "source_triangles_after_conversion": 11128,
+      "collision_dimensions_m": [
+        0.21837973594665527,
+        0.21838170289993286,
+        0.30918481945991516
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "runtime_sha256": "0f0f572c61e7708fc39d6281ac7473ad6840c62b402a665eb1509e5aba12d0a2",
+      "godot": {
+        "dimensions_m": [
+          0.218379735946655,
+          0.309184819459915,
+          0.218381702899933
+        ],
+        "id": "ceramic_vase_02",
+        "kind": "model",
+        "triangles": 11128
+      }
+    },
+    {
+      "id": "potted_plant_01",
+      "name": "Potted Plant 01",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/fcd99862-9dc0-4735-bc8d-4b03b9f0a8f6/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/potted_plant_01/source_1k.blend",
+          "bytes": 7596659,
+          "sha256": "b48d6aff1ef5efc6becb4d2ac5dc9bfd211a67eb23987b05ada15c3c802ca559",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/40895d64-e535-4087-8afc-5c7c384e86e8/",
+          "file_id": "40895d64-e535-4087-8afc-5c7c384e86e8"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "fcd99862-9dc0-4735-bc8d-4b03b9f0a8f6",
+      "version_id": "8145d518-158b-4839-9150-3ace7e9eb0a4",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/potted_plant_01/source_1k.blend",
+      "triangle_budget": 50000,
+      "portable_materials": true,
+      "runtime_path": "assets/models/museum/potted_plant_01/potted_plant_01.glb",
+      "dimensions_m": [
+        0.5889185070991516,
+        0.6366117596626282,
+        1.3507788181304932
+      ],
+      "source_triangles_after_conversion": 39790,
+      "collision_dimensions_m": [
+        0.46620506048202515,
+        0.46620503067970276,
+        0.53143310546875
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced concealed gravel and retained the authored leaf mesh without subdivision."
+      ],
+      "runtime_sha256": "a1e90732ff535816b8306cf56f1d858faded97635e6bdf4129f3efd6439380a7",
+      "godot": {
+        "dimensions_m": [
+          0.588918507099152,
+          1.35077881813049,
+          0.636611759662628
+        ],
+        "id": "potted_plant_01",
+        "kind": "model",
+        "triangles": 39790
+      }
+    },
+    {
+      "id": "potted_plant_04",
+      "name": "Potted Plant 04",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/82617122-e368-4bda-97c7-a2ca03048a88/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/potted_plant_04/source_1k.blend",
+          "bytes": 3690784,
+          "sha256": "2eb28ce78f3bbe70d00c83f3e517d836cda59731d00dacfdd856d170535672c3",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/9692f09e-24ed-4317-a13f-da68e9ef7af4/",
+          "file_id": "9692f09e-24ed-4317-a13f-da68e9ef7af4"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "82617122-e368-4bda-97c7-a2ca03048a88",
+      "version_id": "e9216e20-8531-4d9b-a933-a2322b2d4561",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/potted_plant_04/source_1k.blend",
+      "triangle_budget": 50000,
+      "runtime_path": "assets/models/museum/potted_plant_04/potted_plant_04.glb",
+      "dimensions_m": [
+        0.16788628697395325,
+        0.18379279971122742,
+        0.26659440994262695
+      ],
+      "source_triangles_after_conversion": 49000,
+      "collision_dimensions_m": [
+        0.16788628697395325,
+        0.18379279971122742,
+        0.26659440994262695
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Reduced evaluated mesh to a 50,000-triangle budget; source preserved."
+      ],
+      "runtime_sha256": "24061383cad49c92cae57fed17114e0eb617bb781c0b4358d8e85e77b8406143",
+      "godot": {
+        "dimensions_m": [
+          0.167886286973953,
+          0.266594409942627,
+          0.183792799711227
+        ],
+        "id": "potted_plant_04",
+        "kind": "model",
+        "triangles": 49000
+      }
+    },
+    {
+      "id": "court_palm",
+      "name": "Palm Tree Medium Dense",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/f9c65ca8-8ad7-4b2b-80c1-b3634862da1d/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/court_palm/source_1k.blend",
+          "bytes": 5758652,
+          "sha256": "547e0d8f9cb826faf5bc62147d0b8a3039d20bca3a03b99655b2c6f4a745c198",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/509779fc-82d4-4638-8cc6-b878a1d84774/",
+          "file_id": "509779fc-82d4-4638-8cc6-b878a1d84774"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Amanpreet Bajwa"
+      ],
+      "asset_base_id": "f9c65ca8-8ad7-4b2b-80c1-b3634862da1d",
+      "version_id": "a0afd1bf-1b58-4123-b197-b5f90d239097",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/court_palm/source_1k.blend",
+      "triangle_budget": 50000,
+      "target_height_m": 5.5,
+      "portable_materials": true,
+      "runtime_path": "assets/models/museum/court_palm/court_palm.glb",
+      "dimensions_m": [
+        2.8609421253204346,
+        2.9189624786376953,
+        5.499999523162842
+      ],
+      "source_triangles_after_conversion": 15851,
+      "collision_dimensions_m": [
+        0.2900274097919464,
+        0.3412347137928009,
+        1.394395351409912
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Uniformly fitted to 5.5 m tall for the court.",
+        "Restricted static collision to the lower trunk; the planted island protects the base and leaves remain nonblocking."
+      ],
+      "runtime_sha256": "7b3307a851ee4851609fb844b8d2c47d0423766fbbfba1c26759cb17c6e193e6",
+      "godot": {
+        "dimensions_m": [
+          2.86094212532043,
+          5.49999952316284,
+          2.9189624786377
+        ],
+        "id": "court_palm",
+        "kind": "model",
+        "triangles": 15851
+      }
+    },
+    {
+      "id": "court_magnolia",
+      "name": "Southern Magnolia",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/5cd40b80-c03d-4832-90e1-32dd7e783873/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/court_magnolia/source_1k.blend",
+          "bytes": 10075433,
+          "sha256": "f8da7db0fe590290835d0f52701e88618f6189069c843e5f069209653d37be81",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/60440956-8d8f-4b34-877a-73c909fb9765/",
+          "file_id": "60440956-8d8f-4b34-877a-73c909fb9765"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Esparza Rudy"
+      ],
+      "asset_base_id": "5cd40b80-c03d-4832-90e1-32dd7e783873",
+      "version_id": "68f5daef-7b7f-4fed-962b-9228713296ff",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/court_magnolia/source_1k.blend",
+      "triangle_budget": 50000,
+      "target_height_m": 5.5,
+      "portable_materials": true,
+      "runtime_path": "assets/models/museum/court_magnolia/court_magnolia.glb",
+      "dimensions_m": [
+        3.209475040435791,
+        3.244800567626953,
+        5.499999523162842
+      ],
+      "source_triangles_after_conversion": 49000,
+      "collision_dimensions_m": [
+        2.780076503753662,
+        2.966249465942383,
+        1.4999433755874634
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 50,000-triangle budget; source preserved.",
+        "Uniformly fitted to 5.5 m tall for the court.",
+        "Restricted static collision to the lower trunk; the planted island protects the base and leaves remain nonblocking."
+      ],
+      "runtime_sha256": "96379cc9660eec5acdd107efdcbb7026e0d9a40df2a581511e49e21871eed1c8",
+      "godot": {
+        "dimensions_m": [
+          3.20947504043579,
+          5.49999952316284,
+          3.24480056762695
+        ],
+        "id": "court_magnolia",
+        "kind": "model",
+        "triangles": 49000
+      }
+    },
+    {
+      "id": "carved_bench",
+      "name": "Painted Wooden Sofa",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/331afbd0-0322-423e-8967-d41257b93b62/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-13",
+      "runtime_status": "Source import and placement checked; player visual/headset feedback pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/carved_bench/source_1k.blend",
+          "bytes": 4347234,
+          "sha256": "297d362787b284a1952add8ff75d5132410113112928f6fa010907d45d7e63bf",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/f074aebb-c5cb-4a9e-a7f3-657c144fd55b/",
+          "file_id": "f074aebb-c5cb-4a9e-a7f3-657c144fd55b"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "331afbd0-0322-423e-8967-d41257b93b62",
+      "version_id": "ed9a70ca-52eb-4b35-96a4-3dac125d668b",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/carved_bench/source_1k.blend",
+      "triangle_budget": 50000,
+      "runtime_path": "assets/models/museum/carved_bench/carved_bench.glb",
+      "dimensions_m": [
+        2.4517107009887695,
+        0.7873162031173706,
+        1.2810335159301758
+      ],
+      "source_triangles_after_conversion": 5826,
+      "collision_dimensions_m": [
+        2.4517107009887695,
+        0.7873162031173706,
+        1.2810335159301758
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "runtime_sha256": "62225f3f8be79d2b4fa88e199138b6936e0a3f2b8eda7dd86b276f69da757f74",
+      "godot": {
+        "dimensions_m": [
+          2.45171070098877,
+          1.28103351593018,
+          0.787316203117371
+        ],
+        "id": "carved_bench",
+        "kind": "model",
+        "triangles": 5826
+      }
+    }
+  ]
+}

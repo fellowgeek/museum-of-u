@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/GodotVR/godot-xr-tools",
+  "commit": "6c6189bdfcdf855052ef1aeb9f3e0ec4c7a7eb60",
+  "retrieved": "2026-11-09",
+  "source_directory": "addons/godot-xr-tools/hands",
+  "runtime_directory": "assets/models/xr_hands",
+  "asset_license": "CC0-1.0",
+  "calibration_license": "MIT",
+  "selection": "Full Glove low-poly Hand_low_L/R, glove_normal, four paired pose resources",
+  "adaptation": "Original meshes/poses/normal map; local charcoal material, sampled finger blends, grip-to-palm profile calibration. No toolkit plugin or locomotion installed.",
+  "sha256": {
+    "Hand_low_L.gltf": "d258e8207dcf0824402a184007086eb4e1ae599996ee855549321536a35cf494",
+    "Hand_low_R.gltf": "19cbbf3c2fd3b8f0a1319056854975b99cdb6dfe3caa9b09018bb865a3964de1",
+    "LICENSE.md": "cbe5dc22b073664e9f4412904c40de66dbc6742c9e7b8c2a8b82ecde54034c10",
+    "TOOLKIT_LICENSE.txt": "3c7b052e959551657929dc088dc7930cfffdabbe1ce327879c875aa3c1f38b7c",
+    "glove_normal.png": "e81b2dc66fdc40ebb6161f5651b4e952e6997b4f16b1ebea8fd94887d0c333c4",
+    "left/Grip 5.res": "08d4d5ba821cdb8441a43b52fa296aad753077a940813cd16d79a419aa90fc00",
+    "left/Grip Shaft.res": "2be04356f76f516afc4453d8c88febb5022a17f1bb18ccb89e5a04e5261e8dee",
+    "left/Grip.res": "5f0ad88d3f9127ba37508731752b62ac44e1d731ac35e62c5ef9a27c6a74efbf",
+    "left/Sign_Point.res": "f903cf0a39148ded745c8393ee9fb7dfcc93f24b4d4e37a4b52258abc422f442",
+    "right/Grip 5.res": "1525f2dcc06a864910c75ef3fac3ff5a3b85e250a6fe204ba1f5f5b017000538",
+    "right/Grip Shaft.res": "e10c5eaebe5e6678e7673827e1f122d64859f439b19d349b04bb924b4ee1f433",
+    "right/Grip.res": "f32e8d70d384732e8f5281b1eb4819e4ae5f1cd59228ec1f9d2587e1b6282966",
+    "right/Sign_Point.res": "3a0f7b40668f872adf6efdfa8cbbb90b451df4be0f8a25330b688b830011dc03"
+  }
+}

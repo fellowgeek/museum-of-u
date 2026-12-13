@@ -1,0 +1,12 @@
+{
+  "name": "Animated Interior Door",
+  "assetBaseId": "5b017692-720c-4d46-942a-3e69bb30d817",
+  "id": "63da78a8-ea3c-4eeb-94e9-38e701fcada9",
+  "license": "royalty_free",
+  "isFree": true,
+  "author": "John Martin",
+  "retrieved": "2026-10-21",
+  "source_sha256": "375992477f2c854b858a83793ff17d0deb024f9613a20a05f83d58431b396527",
+  "source_url": "https://www.blenderkit.com/asset-gallery-detail/5b017692-720c-4d46-942a-3e69bb30d817/",
+  "modifications": "Uniform 1.2 scale; sampled object animation; source Principled materials; runtime collision and surrounds"
+}

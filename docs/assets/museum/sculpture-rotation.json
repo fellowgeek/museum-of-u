@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "license_evidence": [
+    {
+      "path": "third_party_assets/museum/licenses/blendkit-licenses-2026-11-17.html",
+      "bytes": 96051,
+      "sha256": "938419448680651882f3d5209b78c85d9d959cc512c6ba4d32e5bbc6991d8cd3",
+      "download_url": "https://www.blendkit.com/docs/licenses/"
+    },
+    {
+      "path": "third_party_assets/museum/licenses/blendkit-games-faq-2026-11-17.html",
+      "bytes": 92513,
+      "sha256": "a870e54c5f125dbf18f352047f0ef20116aad70748dd0c4a1fb19dd81b744ce9",
+      "download_url": "https://www.blendkit.com/docs/licenses/licensing-faq/"
+    }
+  ],
+  "assets": [
+    {
+      "id": "expressive_stone",
+      "name": "Expressive Female Statue Aged Stone",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/f0d5cadb-7a1e-463a-bb19-3c7c90c657cb/",
+      "license": "Blendkit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/expressive_stone/source.blend",
+          "bytes": 1669013,
+          "sha256": "b6f69f9f1579a880184dc4c54f9f60fec2d9228afb50b8f169e3e73c7b3b3c88",
+          "file_id": "a557249f-944a-474b-b0bd-5f6f6d50d284",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/a557249f-944a-474b-b0bd-5f6f6d50d284/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 0.7,
+      "triangle_budget": 22000,
+      "portable_materials": true,
+      "authors": [
+        "Eleanie"
+      ],
+      "asset_base_id": "f0d5cadb-7a1e-463a-bb19-3c7c90c657cb",
+      "version_id": "46b8ad91-8c8f-48c0-9c50-e53dd4b88b9e",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "distribution_conditions": "Commercial use within a game. Do not redistribute standalone models. Distributed games must prevent direct asset extraction.",
+      "source_entry": "third_party_assets/museum/blenderkit/expressive_stone/source.blend",
+      "runtime_path": "assets/models/museum/expressive_stone/expressive_stone.glb",
+      "dimensions_m": [
+        1.0506458282470703,
+        1.3803712129592896,
+        0.699999988079071
+      ],
+      "source_triangles_after_conversion": 9172,
+      "collision_dimensions_m": [
+        1.0506458282470703,
+        1.3803712129592896,
+        0.699999988079071
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 0.7 m tall."
+      ],
+      "godot_dimensions_m": [
+        1.05064582824707,
+        0.699999988079071,
+        1.38037121295929
+      ],
+      "render_triangles": 9172,
+      "runtime_sha256": "11fde2abf54e548a82af4e995df904e679b93b317a9168866db265efa81e2462"
+    },
+    {
+      "id": "guadeloupe_wood",
+      "name": "Guadeloupe Woman Wood Statue",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/951a04d9-2351-4c47-b1ef-c29617dabb42/",
+      "license": "Blendkit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/guadeloupe_wood/source.blend",
+          "bytes": 11354337,
+          "sha256": "78146fa665bba15f2bca2a8ebfff798edb412fc41a06206c02724b6bab6454a1",
+          "file_id": "9125f580-9917-4162-bd54-7b5b6369b26a",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/9125f580-9917-4162-bd54-7b5b6369b26a/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 1.3,
+      "triangle_budget": 30000,
+      "portable_materials": true,
+      "authors": [
+        "Artur Gruszka"
+      ],
+      "asset_base_id": "951a04d9-2351-4c47-b1ef-c29617dabb42",
+      "version_id": "14ddf124-db06-4353-a14c-832e268b9978",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "distribution_conditions": "Commercial use within a game. Do not redistribute standalone models. Distributed games must prevent direct asset extraction.",
+      "source_entry": "third_party_assets/museum/blenderkit/guadeloupe_wood/source.blend",
+      "runtime_path": "assets/models/museum/guadeloupe_wood/guadeloupe_wood.glb",
+      "dimensions_m": [
+        0.2406478226184845,
+        0.39136791229248047,
+        1.3000000715255737
+      ],
+      "source_triangles_after_conversion": 29400,
+      "collision_dimensions_m": [
+        0.2406478226184845,
+        0.39136791229248047,
+        1.3000000715255737
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 1.3 m tall.",
+        "Reduced the evaluated mesh to a 30,000-triangle budget."
+      ],
+      "godot_dimensions_m": [
+        0.240647822618484,
+        1.30000007152557,
+        0.39136791229248
+      ],
+      "render_triangles": 29400,
+      "runtime_sha256": "98b2fbe9baff748449c8605199a5b7ac32b1a9156c3324a343f988f6375e6e92"
+    },
+    {
+      "id": "sad_woman",
+      "name": "Sad woman statue",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/32a52ea4-2997-4f16-9ffe-5d3bfb1479e3/",
+      "license": "Blendkit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/sad_woman/source.blend",
+          "bytes": 983189,
+          "sha256": "c9a6c5a2bcfb0f3202798c8908d5c601868e308dbf9c4ea7c117ec55b06525be",
+          "file_id": "e9b9440c-767b-4ac4-8d19-eba7a169e6fc",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/e9b9440c-767b-4ac4-8d19-eba7a169e6fc/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 1.8,
+      "triangle_budget": 27000,
+      "portable_materials": true,
+      "authors": [
+        "Lucas allvs"
+      ],
+      "asset_base_id": "32a52ea4-2997-4f16-9ffe-5d3bfb1479e3",
+      "version_id": "4c165b93-29d9-441b-8da2-bcfbfec5e53c",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "distribution_conditions": "Commercial use within a game. Do not redistribute standalone models. Distributed games must prevent direct asset extraction.",
+      "source_entry": "third_party_assets/museum/blenderkit/sad_woman/source.blend",
+      "runtime_path": "assets/models/museum/sad_woman/sad_woman.glb",
+      "dimensions_m": [
+        0.9134432077407837,
+        1.2789311408996582,
+        1.8000000715255737
+      ],
+      "source_triangles_after_conversion": 11145,
+      "collision_dimensions_m": [
+        0.9134432077407837,
+        1.2789311408996582,
+        1.8000000715255737
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 1.8 m tall."
+      ],
+      "godot_dimensions_m": [
+        0.913443207740784,
+        1.80000007152557,
+        1.27893114089966
+      ],
+      "render_triangles": 11145,
+      "runtime_sha256": "30476306237aa81a0cba2778705e86904bf32ac6396ae3cc70cfcfd41b6a8637"
+    },
+    {
+      "id": "jungling",
+      "name": "statue of Vs Jungling",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/bf049fb2-dc12-48bf-8663-2ecd6e3a31f5/",
+      "license": "Blendkit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/jungling/source.blend",
+          "bytes": 3768216,
+          "sha256": "cb5e28992c3b8372a9e216210980b61fadea699195df99bf58d20692f3c5a6b4",
+          "file_id": "92167d40-3154-4ee4-9c75-45e0d86804aa",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/92167d40-3154-4ee4-9c75-45e0d86804aa/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 1.85,
+      "triangle_budget": 36000,
+      "portable_materials": true,
+      "authors": [
+        "Famous Statues in Rome by dadadesign"
+      ],
+      "asset_base_id": "bf049fb2-dc12-48bf-8663-2ecd6e3a31f5",
+      "version_id": "d10b28a0-14e6-43cd-b778-476ad8ff5d14",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "distribution_conditions": "Commercial use within a game. Do not redistribute standalone models. Distributed games must prevent direct asset extraction.",
+      "source_entry": "third_party_assets/museum/blenderkit/jungling/source.blend",
+      "runtime_path": "assets/models/museum/jungling/jungling.glb",
+      "dimensions_m": [
+        0.8797833919525146,
+        0.5484038591384888,
+        1.850000023841858
+      ],
+      "source_triangles_after_conversion": 35280,
+      "collision_dimensions_m": [
+        0.8797833919525146,
+        0.5484038591384888,
+        1.850000023841858
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 1.85 m tall.",
+        "Reduced the evaluated mesh to a 36,000-triangle budget."
+      ],
+      "godot_dimensions_m": [
+        0.879783391952515,
+        1.85000002384186,
+        0.548403859138489
+      ],
+      "render_triangles": 35280,
+      "runtime_sha256": "39e4375291c97ff51005a625cb1b2d10e9782d84b7da5adc9aced5c820dde692"
+    },
+    {
+      "id": "tiki_stone",
+      "name": "Tiki God Pineapple Top Statue Stone",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/019a73b5-eebe-4854-a34c-1f1511d90062/",
+      "license": "Blendkit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/tiki_stone/source.blend",
+          "bytes": 1415006,
+          "sha256": "fac664641124bbbca11d09bd6897abf4a8e34911d620725f32844d49c816acd4",
+          "file_id": "68adc53d-1bd6-4c1d-8433-a5d3222b35f2",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/68adc53d-1bd6-4c1d-8433-a5d3222b35f2/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 1.38,
+      "triangle_budget": 23000,
+      "portable_materials": true,
+      "authors": [
+        "Eleanie"
+      ],
+      "asset_base_id": "019a73b5-eebe-4854-a34c-1f1511d90062",
+      "version_id": "7b329b06-548e-40e0-bf90-8fa0e46c5fb2",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "distribution_conditions": "Commercial use within a game. Do not redistribute standalone models. Distributed games must prevent direct asset extraction.",
+      "source_entry": "third_party_assets/museum/blenderkit/tiki_stone/source.blend",
+      "runtime_path": "assets/models/museum/tiki_stone/tiki_stone.glb",
+      "dimensions_m": [
+        0.310893714427948,
+        0.31724196672439575,
+        1.3799999952316284
+      ],
+      "source_triangles_after_conversion": 6162,
+      "collision_dimensions_m": [
+        0.310893714427948,
+        0.31724196672439575,
+        1.3799999952316284
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 1.38 m tall."
+      ],
+      "godot_dimensions_m": [
+        0.310893714427948,
+        1.37999999523163,
+        0.317241966724396
+      ],
+      "render_triangles": 6162,
+      "runtime_sha256": "ace5978aa778293a1593dd0e667b65fa4046ec96ed023a20a603abc84d5a290c"
+    },
+    {
+      "id": "salmacis",
+      "name": "statue of Vs La Nymphe Salmacis",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/e809ab4d-2b70-4967-b015-d1bc0bd4859b/",
+      "license": "Blendkit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/salmacis/source.blend",
+          "bytes": 3413007,
+          "sha256": "50d99fc49227b2aea736e61d004edd9d4d623311f75aba9ac7d184640309a121",
+          "file_id": "c8f14d29-f528-4adb-942e-7a13336200e1",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/c8f14d29-f528-4adb-942e-7a13336200e1/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 1.28,
+      "triangle_budget": 36000,
+      "portable_materials": true,
+      "authors": [
+        "Famous Statues in Rome by dadadesign"
+      ],
+      "asset_base_id": "e809ab4d-2b70-4967-b015-d1bc0bd4859b",
+      "version_id": "90cad480-838a-4fd4-9cdf-3c67ecf34622",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "distribution_conditions": "Commercial use within a game. Do not redistribute standalone models. Distributed games must prevent direct asset extraction.",
+      "source_entry": "third_party_assets/museum/blenderkit/salmacis/source.blend",
+      "runtime_path": "assets/models/museum/salmacis/salmacis.glb",
+      "dimensions_m": [
+        1.2840672731399536,
+        0.9199569225311279,
+        1.2799999713897705
+      ],
+      "source_triangles_after_conversion": 35280,
+      "collision_dimensions_m": [
+        1.2840672731399536,
+        0.9199569225311279,
+        1.2799999713897705
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 1.28 m tall.",
+        "Reduced the evaluated mesh to a 36,000-triangle budget."
+      ],
+      "godot_dimensions_m": [
+        1.28406727313995,
+        1.27999997138977,
+        0.919956922531128
+      ],
+      "render_triangles": 35280,
+      "runtime_sha256": "ca8184c8a062f58007bde1b5eda7e863b59e79c217317170696530f47baa1ca8"
+    },
+    {
+      "id": "canova_naiad",
+      "name": "Canova naiad statue",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/d4372df8-6b26-4b33-b7d7-22861b4bfc8d/",
+      "license": "Blendkit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/canova_naiad/source.blend",
+          "bytes": 3343504,
+          "sha256": "79e240c1ec6a69151cd45480a5558678abde05e93ed758a1dc487fed27c760cb",
+          "file_id": "529a8ffd-bdc1-4e9f-86fe-78f1a4f46957",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/529a8ffd-bdc1-4e9f-86fe-78f1a4f46957/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 0.78,
+      "triangle_budget": 36000,
+      "portable_materials": true,
+      "authors": [
+        "Famous Statues in Rome by dadadesign"
+      ],
+      "asset_base_id": "d4372df8-6b26-4b33-b7d7-22861b4bfc8d",
+      "version_id": "d7c4c911-3242-4dfb-ac5c-57206f6c0a4d",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "distribution_conditions": "Commercial use within a game. Do not redistribute standalone models. Distributed games must prevent direct asset extraction.",
+      "source_entry": "third_party_assets/museum/blenderkit/canova_naiad/source.blend",
+      "runtime_path": "assets/models/museum/canova_naiad/canova_naiad.glb",
+      "dimensions_m": [
+        1.7856379747390747,
+        0.7573093175888062,
+        0.7799999713897705
+      ],
+      "source_triangles_after_conversion": 35280,
+      "collision_dimensions_m": [
+        1.7856379747390747,
+        0.7573093175888062,
+        0.7799999713897705
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 0.78 m tall.",
+        "Reduced the evaluated mesh to a 36,000-triangle budget."
+      ],
+      "godot_dimensions_m": [
+        1.78563797473907,
+        0.779999971389771,
+        0.757309317588806
+      ],
+      "render_triangles": 35280,
+      "runtime_sha256": "340a2be5fa114ab5ebdfd069e194255d0ea49853fbf3029316656ec21b5164fb"
+    },
+    {
+      "id": "concrete_buddha",
+      "name": "Buddha Concrete Statue",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/1bc5075c-83c1-49cd-8280-12ad9e43798f/",
+      "license": "Blendkit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/concrete_buddha/source.blend",
+          "bytes": 9690515,
+          "sha256": "5c55da1f2c81ff3168c00232ec0eb2c60250bf1108346e4e2442e3c808b9a633",
+          "file_id": "30c84a90-5c16-4f01-b352-d8c022e8fbbd",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/30c84a90-5c16-4f01-b352-d8c022e8fbbd/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 1.3,
+      "triangle_budget": 35000,
+      "portable_materials": true,
+      "authors": [
+        "ImNoah"
+      ],
+      "asset_base_id": "1bc5075c-83c1-49cd-8280-12ad9e43798f",
+      "version_id": "a886deea-28ed-4f2e-9d65-1c7dd411fb00",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "distribution_conditions": "Commercial use within a game. Do not redistribute standalone models. Distributed games must prevent direct asset extraction.",
+      "source_entry": "third_party_assets/museum/blenderkit/concrete_buddha/source.blend",
+      "runtime_path": "assets/models/museum/concrete_buddha/concrete_buddha.glb",
+      "dimensions_m": [
+        0.9182624816894531,
+        0.537365198135376,
+        1.2999999523162842
+      ],
+      "source_triangles_after_conversion": 34300,
+      "collision_dimensions_m": [
+        0.9182624816894531,
+        0.537365198135376,
+        1.2999999523162842
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 1.3 m tall.",
+        "Reduced the evaluated mesh to a 35,000-triangle budget."
+      ],
+      "godot_dimensions_m": [
+        0.918262481689453,
+        1.29999995231628,
+        0.537365198135376
+      ],
+      "render_triangles": 34300,
+      "runtime_sha256": "7befbea410ed93c50b6eed32ffdfd405219fbc5c2fa3a4381c05af2bef46567b"
+    },
+    {
+      "id": "wooden_elephant",
+      "name": "Carved Wooden Elephant",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/b2eec10f-2920-4f60-9271-fca5c690029f/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/wooden_elephant/source.blend",
+          "bytes": 4529217,
+          "sha256": "9024cf39e47a18b649574abb69ab05118cbf3d1cf81e9f29369360c32e62e3d3",
+          "file_id": "7a7f0817-7e85-413d-a6f3-2d43abfaa3a0",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/7a7f0817-7e85-413d-a6f3-2d43abfaa3a0/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 0.86,
+      "triangle_budget": 25000,
+      "portable_materials": true,
+      "authors": [
+        "Poly Haven"
+      ],
+      "asset_base_id": "b2eec10f-2920-4f60-9271-fca5c690029f",
+      "version_id": "ad145b69-034e-4ca6-8a52-b0f7248ee03b",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/wooden_elephant/source.blend",
+      "runtime_path": "assets/models/museum/wooden_elephant/wooden_elephant.glb",
+      "dimensions_m": [
+        0.9765660762786865,
+        0.5148031115531921,
+        0.85999995470047
+      ],
+      "source_triangles_after_conversion": 2752,
+      "collision_dimensions_m": [
+        0.9765660762786865,
+        0.5148031115531921,
+        0.85999995470047
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 0.86 m tall."
+      ],
+      "godot_dimensions_m": [
+        0.976566076278687,
+        0.85999995470047,
+        0.514803111553192
+      ],
+      "render_triangles": 2752,
+      "runtime_sha256": "67452a64d0a552c49a066dceb6973e989768de90b3495b79d350482a998412f4"
+    },
+    {
+      "id": "bronze_ray",
+      "name": "Bronze Ray Statue",
+      "provider": "Blendkit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/50df2d82-3d9f-4e63-ad8b-e1d826e53bfb/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-17",
+      "runtime_status": "Placed in the Sculpture Hall rotation. Godot import, support, clearance and source views verified. Player review pending.",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/bronze_ray/source.blend",
+          "bytes": 5214919,
+          "sha256": "5d39e0c18784b5b42e61c4f9ed7bd4220fa41cdcb7ad5064e9b417cabdb404f3",
+          "file_id": "7c171fa1-6d29-45ed-a9ae-5d2e3aad62e4",
+          "file_type": "resolution_1K",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/7c171fa1-6d29-45ed-a9ae-5d2e3aad62e4/"
+        }
+      ],
+      "kind": "model",
+      "target_height_m": 0.63,
+      "triangle_budget": 20000,
+      "portable_materials": true,
+      "authors": [
+        "Poly Haven"
+      ],
+      "asset_base_id": "50df2d82-3d9f-4e63-ad8b-e1d826e53bfb",
+      "version_id": "541dfa62-2cd7-4f26-9b71-1fe43be39830",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/bronze_ray/source.blend",
+      "runtime_path": "assets/models/museum/bronze_ray/bronze_ray.glb",
+      "dimensions_m": [
+        0.7559113502502441,
+        0.5721983909606934,
+        0.6299999952316284
+      ],
+      "source_triangles_after_conversion": 1844,
+      "collision_dimensions_m": [
+        0.7559113502502441,
+        0.5721983909606934,
+        0.6299999952316284
+      ],
+      "modifications": [
+        "Applied transforms, grounded the mesh and exported a static collision hull.",
+        "Converted source materials to glTF PBR.",
+        "Uniformly scaled the work to 0.63 m tall."
+      ],
+      "godot_dimensions_m": [
+        0.755911350250244,
+        0.629999995231628,
+        0.572198390960693
+      ],
+      "render_triangles": 1844,
+      "runtime_sha256": "920d8176d29ade7593d0fe62ee923be5d941cd1f5843ab0c606dc289ed4b7e29"
+    }
+  ]
+}

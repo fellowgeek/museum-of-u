@@ -1,0 +1,620 @@
+{
+  "version": 1,
+  "license_evidence": [
+    {
+      "path": "third_party_assets/museum/licenses/blenderkit-2026-11-14.html",
+      "bytes": 96050,
+      "sha256": "13d6311d354cfb118173093d8650526f0ac8f92c6ef256e5fb31325ce62be652",
+      "download_url": "https://www.blendkit.com/docs/licenses/"
+    },
+    {
+      "path": "third_party_assets/museum/licenses/blenderkit-faq-2026-11-14.html",
+      "bytes": 92513,
+      "sha256": "258b5096d7f0079fa91694681c6e5bb13c730d044b0ae9575e249ecff58d70ed",
+      "download_url": "https://www.blendkit.com/docs/licenses/licensing-faq/"
+    }
+  ],
+  "assets": [
+    {
+      "id": "venus_statue",
+      "name": "Venus de Milo sculpture",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/235fab8c-fda5-4e81-9397-f093a311753e/",
+      "license": "BlenderKit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/venus_statue/source.blend",
+          "bytes": 13650573,
+          "sha256": "f320f741f07c36b9387ea4b019ed66021e308ebfa131cf65e94055dfdc50d749",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/04b51271-8760-41ee-8f26-6ffbe874e822/",
+          "file_id": "04b51271-8760-41ee-8f26-6ffbe874e822"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "antoine f"
+      ],
+      "asset_base_id": "235fab8c-fda5-4e81-9397-f093a311753e",
+      "version_id": "d1fb2408-deec-416a-9fcc-8002655f4f65",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "target_height_m": 2.1,
+      "triangle_budget": 30000,
+      "portable_materials": true,
+      "distribution_conditions": "Use within the game; no standalone model/asset-pack redistribution. Game assets must not be easily extractable. Local evaluation only until release protection is resolved.",
+      "source_entry": "third_party_assets/museum/blenderkit/venus_statue/source.blend",
+      "runtime_path": "assets/models/museum/venus_statue/venus_statue.glb",
+      "dimensions_m": [
+        0.6621628999710083,
+        0.5950762033462524,
+        2.1000001430511475
+      ],
+      "source_triangles_after_conversion": 29400,
+      "collision_dimensions_m": [
+        0.6621628999710083,
+        0.5950762033462524,
+        2.1000001430511475
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 30,000-triangle budget; source preserved.",
+        "Uniformly fitted to 2.1 m tall for the court."
+      ],
+      "runtime_sha256": "a16b9a0039130a47e61da1a5885fad4ae4e2dc151296f6f96191e4ade008f849",
+      "godot": {
+        "dimensions_m": [
+          0.662162899971008,
+          2.10000014305115,
+          0.595076203346252
+        ],
+        "id": "venus_statue",
+        "kind": "model",
+        "triangles": 29400
+      }
+    },
+    {
+      "id": "bathing_goddess",
+      "name": "Antique Bathing Goddess Statue White",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/58a9f366-ba09-4203-bf87-a0b712bda37b/",
+      "license": "BlenderKit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/bathing_goddess/source.blend",
+          "bytes": 852109,
+          "sha256": "23625c0d1fc6a1d8b35b8dda767b37b857193d3da5b8bcf9faa1198693c117e8",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/2aef8eb6-84b7-465d-86a3-39c6e2efbc18/",
+          "file_id": "2aef8eb6-84b7-465d-86a3-39c6e2efbc18"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Eleanie "
+      ],
+      "asset_base_id": "58a9f366-ba09-4203-bf87-a0b712bda37b",
+      "version_id": "d9847a4b-7177-40f0-8b8c-33abb86ba213",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "target_height_m": 1.9,
+      "triangle_budget": 20000,
+      "portable_materials": true,
+      "distribution_conditions": "Use within the game; no standalone model/asset-pack redistribution. Game assets must not be easily extractable. Local evaluation only until release protection is resolved.",
+      "source_entry": "third_party_assets/museum/blenderkit/bathing_goddess/source.blend",
+      "runtime_path": "assets/models/museum/bathing_goddess/bathing_goddess.glb",
+      "dimensions_m": [
+        0.627619743347168,
+        0.8083432912826538,
+        1.9000000953674316
+      ],
+      "source_triangles_after_conversion": 9224,
+      "collision_dimensions_m": [
+        0.627619743347168,
+        0.8083432912826538,
+        1.9000000953674316
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Uniformly fitted to 1.9 m tall for the court."
+      ],
+      "runtime_sha256": "f2cfc56358fdd56bfc3c405831c3d1569d444e41ea35b8d69f98be1d889c7fcc",
+      "godot": {
+        "dimensions_m": [
+          0.627619743347168,
+          1.90000009536743,
+          0.808343291282654
+        ],
+        "id": "bathing_goddess",
+        "kind": "model",
+        "triangles": 9224
+      }
+    },
+    {
+      "id": "seated_sculpture",
+      "name": "Stone Seated Female Sculpture",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/af5c313d-ad55-46bd-b29d-01405bc312b2/",
+      "license": "BlenderKit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/seated_sculpture/source.blend",
+          "bytes": 1642162,
+          "sha256": "c0ce487b59950241a405c5864802355f5f3c2d8fcb13fcbb01b1f72e686e4f80",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/9d8f4886-aef3-4f82-9866-d4d4bbff8f01/",
+          "file_id": "9d8f4886-aef3-4f82-9866-d4d4bbff8f01"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Eleanie "
+      ],
+      "asset_base_id": "af5c313d-ad55-46bd-b29d-01405bc312b2",
+      "version_id": "3539da19-e007-48cc-b2d1-aaa76b8c8b04",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "target_height_m": 1.2,
+      "triangle_budget": 20000,
+      "portable_materials": true,
+      "distribution_conditions": "Use within the game; no standalone model/asset-pack redistribution. Game assets must not be easily extractable. Local evaluation only until release protection is resolved.",
+      "source_entry": "third_party_assets/museum/blenderkit/seated_sculpture/source.blend",
+      "runtime_path": "assets/models/museum/seated_sculpture/seated_sculpture.glb",
+      "dimensions_m": [
+        0.9108074903488159,
+        0.7598125338554382,
+        1.2000000476837158
+      ],
+      "source_triangles_after_conversion": 7998,
+      "collision_dimensions_m": [
+        0.9108074903488159,
+        0.7598125338554382,
+        1.2000000476837158
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Uniformly fitted to 1.2 m tall for the court."
+      ],
+      "runtime_sha256": "5a927db7292de6f991f0cf366322ee63932dd46ae66c1d9db41ebe20db4f9aca",
+      "godot": {
+        "dimensions_m": [
+          0.910807490348816,
+          1.20000004768372,
+          0.759812533855438
+        ],
+        "id": "seated_sculpture",
+        "kind": "model",
+        "triangles": 7998
+      }
+    },
+    {
+      "id": "female_bust",
+      "name": "Female Bust Sculpture",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/73ab4b39-db8d-4684-87ad-c300335c6f46/",
+      "license": "BlenderKit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/female_bust/source.blend",
+          "bytes": 11228121,
+          "sha256": "4fdd3523d5a2733869216793b64a860515d94a642d92be28094b842b4fc42931",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/6a909741-398a-47f4-83e9-09e8df524a38/",
+          "file_id": "6a909741-398a-47f4-83e9-09e8df524a38"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "GL3D Gabriela Linhares"
+      ],
+      "asset_base_id": "73ab4b39-db8d-4684-87ad-c300335c6f46",
+      "version_id": "8b4c2554-4216-4626-b712-519329ae22a6",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "target_height_m": 1.05,
+      "triangle_budget": 30000,
+      "portable_materials": true,
+      "distribution_conditions": "Use within the game; no standalone model/asset-pack redistribution. Game assets must not be easily extractable. Local evaluation only until release protection is resolved.",
+      "source_entry": "third_party_assets/museum/blenderkit/female_bust/source.blend",
+      "runtime_path": "assets/models/museum/female_bust/female_bust.glb",
+      "dimensions_m": [
+        0.6539947986602783,
+        0.5194689035415649,
+        1.0500000715255737
+      ],
+      "source_triangles_after_conversion": 29391,
+      "collision_dimensions_m": [
+        0.6539947986602783,
+        0.5194689035415649,
+        1.0500000715255737
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 30,000-triangle budget; source preserved.",
+        "Uniformly fitted to 1.05 m tall for the court."
+      ],
+      "runtime_sha256": "d86f219c33b6b8229d7671a72d96c01c2ac73eae06c5f5e2d7222d918a3142e7",
+      "godot": {
+        "dimensions_m": [
+          0.653994798660278,
+          1.05000007152557,
+          0.519468903541565
+        ],
+        "id": "female_bust",
+        "kind": "model",
+        "triangles": 29391
+      }
+    },
+    {
+      "id": "taihu_stone",
+      "name": "Taihu Stone Sculpture",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/357a30f1-4fc6-46cf-8bff-ee74d083fdee/",
+      "license": "BlenderKit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/taihu_stone/source.blend",
+          "bytes": 1849237,
+          "sha256": "daedbae2eedce99546b56757680ad383b02ff2fc452855253c26c0abb58f92ce",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/4cee2a2e-606c-4b44-a9bd-b2746e68ef88/",
+          "file_id": "4cee2a2e-606c-4b44-a9bd-b2746e68ef88"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Ken Xie"
+      ],
+      "asset_base_id": "357a30f1-4fc6-46cf-8bff-ee74d083fdee",
+      "version_id": "9c6f859a-1a26-44e8-8560-ddd488c1100d",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "target_height_m": 1.6,
+      "triangle_budget": 30000,
+      "portable_materials": true,
+      "distribution_conditions": "Use within the game; no standalone model/asset-pack redistribution. Game assets must not be easily extractable. Local evaluation only until release protection is resolved.",
+      "source_entry": "third_party_assets/museum/blenderkit/taihu_stone/source.blend",
+      "runtime_path": "assets/models/museum/taihu_stone/taihu_stone.glb",
+      "dimensions_m": [
+        0.6223903298377991,
+        0.8175727128982544,
+        1.600000023841858
+      ],
+      "source_triangles_after_conversion": 29284,
+      "collision_dimensions_m": [
+        0.6223903298377991,
+        0.8175727128982544,
+        1.600000023841858
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Uniformly fitted to 1.6 m tall for the court."
+      ],
+      "runtime_sha256": "b751218676dd1325d4115f443f58e761988c3ace62a1d6633552f2a559bf2c47",
+      "godot": {
+        "dimensions_m": [
+          0.622390329837799,
+          1.60000002384186,
+          0.817572712898254
+        ],
+        "id": "taihu_stone",
+        "kind": "model",
+        "triangles": 29284
+      }
+    },
+    {
+      "id": "alba_ceramics",
+      "name": "Alba Ceramic Sculptural Objects",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/fdfec0a5-4ec5-44b5-a729-5c8e41e0964e/",
+      "license": "BlenderKit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/alba_ceramics/source.blend",
+          "bytes": 528085,
+          "sha256": "617bf5587a1eaedd86fc0a669ccc124237fb2f32f996f170cd9e3de70383f63a",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/b1f8fcc1-dc8e-4c70-a560-576223d63a1e/",
+          "file_id": "b1f8fcc1-dc8e-4c70-a560-576223d63a1e"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Priscila de Melo "
+      ],
+      "asset_base_id": "fdfec0a5-4ec5-44b5-a729-5c8e41e0964e",
+      "version_id": "b97b4f4b-f785-4ff9-b760-20e637f6e52c",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "target_height_m": 0.65,
+      "triangle_budget": 20000,
+      "portable_materials": true,
+      "distribution_conditions": "Use within the game; no standalone model/asset-pack redistribution. Game assets must not be easily extractable. Local evaluation only until release protection is resolved.",
+      "source_entry": "third_party_assets/museum/blenderkit/alba_ceramics/source.blend",
+      "runtime_path": "assets/models/museum/alba_ceramics/alba_ceramics.glb",
+      "dimensions_m": [
+        1.155369520187378,
+        0.4107605218887329,
+        0.6499999761581421
+      ],
+      "source_triangles_after_conversion": 19598,
+      "collision_dimensions_m": [
+        1.155369520187378,
+        0.4107605218887329,
+        0.6499999761581421
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Removed the source display book and grounded each ceramic independently on the shared plinth.",
+        "Reduced evaluated mesh to a 20,000-triangle budget; source preserved.",
+        "Uniformly fitted to 0.65 m tall for the court."
+      ],
+      "exclude_objects": [
+        "Book.001"
+      ],
+      "ground_parts": true,
+      "runtime_sha256": "19acb440c7493fce4fa1ca0944d4f5619694fc1f0f7b25623ed6aa9d85a33010",
+      "godot": {
+        "dimensions_m": [
+          1.15536952018738,
+          0.649999976158142,
+          0.410760521888733
+        ],
+        "id": "alba_ceramics",
+        "kind": "model",
+        "triangles": 19598
+      }
+    },
+    {
+      "id": "calathea_plant",
+      "name": "Calathea plant",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/e6ddf713-19bd-4fff-9ac8-f157509f4858/",
+      "license": "BlenderKit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/calathea_plant/source.blend",
+          "bytes": 4177103,
+          "sha256": "167a0924c6e8561d2d131875994ec76de8078c05fde048352cb7456f7a23f73a",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/e5cb5668-591b-4b53-b65d-67bed13d543f/",
+          "file_id": "e5cb5668-591b-4b53-b65d-67bed13d543f"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Matteo Pascale"
+      ],
+      "asset_base_id": "e6ddf713-19bd-4fff-9ac8-f157509f4858",
+      "version_id": "11067f2a-acb3-4e6c-9314-7c21b149f579",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "target_height_m": 1.1,
+      "triangle_budget": 30000,
+      "portable_materials": true,
+      "distribution_conditions": "Use within the game; no standalone model/asset-pack redistribution. Game assets must not be easily extractable. Local evaluation only until release protection is resolved.",
+      "source_entry": "third_party_assets/museum/blenderkit/calathea_plant/source.blend",
+      "runtime_path": "assets/models/museum/calathea_plant/calathea_plant.glb",
+      "dimensions_m": [
+        1.0643762350082397,
+        1.1360087394714355,
+        1.100000023841858
+      ],
+      "source_triangles_after_conversion": 29394,
+      "collision_dimensions_m": [
+        1.0643762350082397,
+        1.1360087394714355,
+        1.100000023841858
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 30,000-triangle budget; source preserved.",
+        "Uniformly fitted to 1.1 m tall for the court."
+      ],
+      "runtime_sha256": "5dc4a45c9c1568d49f9477e6b6e4f559887159908a7399b8e80e215892df1551",
+      "godot": {
+        "dimensions_m": [
+          1.06437623500824,
+          1.10000002384186,
+          1.13600873947144
+        ],
+        "id": "calathea_plant",
+        "kind": "model",
+        "triangles": 29394
+      }
+    },
+    {
+      "id": "monstera_plant",
+      "name": "Monstera plant",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/65ea3e91-b091-4f2c-97a4-d118c594a537/",
+      "license": "BlenderKit Royalty Free",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/monstera_plant/source.blend",
+          "bytes": 3546931,
+          "sha256": "a990cd54c82ab78aa2933ea8817d215fc32b5e3899cd88cc3009680fb4fb77d8",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/a03c6cf5-4a75-41a9-b6c0-9f01ff400a6a/",
+          "file_id": "a03c6cf5-4a75-41a9-b6c0-9f01ff400a6a"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Matteo Pascale"
+      ],
+      "asset_base_id": "65ea3e91-b091-4f2c-97a4-d118c594a537",
+      "version_id": "a085a84e-7ea1-44fd-ad6b-8a9b9846e570",
+      "catalog_is_free": true,
+      "catalog_license": "royalty_free",
+      "target_height_m": 1.5,
+      "triangle_budget": 40000,
+      "portable_materials": true,
+      "distribution_conditions": "Use within the game; no standalone model/asset-pack redistribution. Game assets must not be easily extractable. Local evaluation only until release protection is resolved.",
+      "source_entry": "third_party_assets/museum/blenderkit/monstera_plant/source.blend",
+      "runtime_path": "assets/models/museum/monstera_plant/monstera_plant.glb",
+      "dimensions_m": [
+        0.9407356977462769,
+        1.0118317604064941,
+        1.5
+      ],
+      "source_triangles_after_conversion": 39196,
+      "collision_dimensions_m": [
+        0.9407356977462769,
+        1.0118317604064941,
+        1.5
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 40,000-triangle budget; source preserved.",
+        "Uniformly fitted to 1.5 m tall for the court."
+      ],
+      "runtime_sha256": "3d45dd0d61a1f5351fc92007490da56a24bfb1c1bb239f5b24d617d35ace2f1e",
+      "godot": {
+        "dimensions_m": [
+          0.940735697746277,
+          1.5,
+          1.01183176040649
+        ],
+        "id": "monstera_plant",
+        "kind": "model",
+        "triangles": 39196
+      }
+    },
+    {
+      "id": "Ground048",
+      "name": "Ground 048",
+      "provider": "ambientCG",
+      "source_url": "https://ambientcg.com/a/Ground048",
+      "license": "CC0-1.0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Source import and placement checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/ambientcg/Ground048/Ground048_2K-JPG.zip",
+          "bytes": 38873290,
+          "sha256": "8219d18b030f1b930002b35e719432997ac6356f7e100d9d5c3474d3a2965272",
+          "download_url": "https://ambientcg.com/get?file=Ground048_2K-JPG.zip"
+        }
+      ],
+      "kind": "material",
+      "authors": [
+        "ambientCG"
+      ],
+      "dimensions_cm": [
+        140,
+        140
+      ],
+      "source_entry": "third_party_assets/museum/ambientcg/Ground048/maps",
+      "runtime_path": "assets/materials/museum/Ground048/material.tres",
+      "tile_size_m": [
+        4.5,
+        4.5
+      ],
+      "godot_measurements": {
+        "id": "Ground048",
+        "kind": "material"
+      },
+      "runtime_sha256": "c11f8be53b7c585b0dc1cfedb24a57f40f4e6a564bf79fd95aad4c8dbd52a1f6",
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/Ground048-0.jpg",
+          "sha256": "a32a33a5263ed58d044c7b7e21a6d7181488c886461f1d6a0445e731637b3b97",
+          "kind": "actual Godot source GPU render"
+        }
+      ],
+      "runtime_textures": [
+        {
+          "path": "assets/materials/museum/Ground048/albedo.jpg",
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "sha256": "318d8a406a954234f9e8715d74913fcab39d5f736f0a85c18d25b6d437c1a0d1"
+        },
+        {
+          "path": "assets/materials/museum/Ground048/normal.jpg",
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "sha256": "55ecc35cd86e1d6ee484de4aa4999fcc5bc36308ade0863ff08b6cd12d190f7d"
+        },
+        {
+          "path": "assets/materials/museum/Ground048/roughness.jpg",
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "sha256": "f4703745b49ca4f6561a38f4fbd64b546c773e3e381f6465827359a7dc486030"
+        }
+      ],
+      "modifications": [
+        "Retained CC0 dirt maps; enlarged texture scale from 1.4 m to 4.5 m, reduced normal strength to 0.3 and darkened the soil tint."
+      ],
+      "normal_strength": 0.3,
+      "albedo_tint": [
+        0.65,
+        0.6,
+        0.55,
+        1
+      ],
+      "godot": {
+        "id": "Ground048",
+        "kind": "material"
+      }
+    }
+  ]
+}

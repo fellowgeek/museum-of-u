@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "world": {
+    "seed_mode": "fixed",
+    "seed": 1930
+  },
+  "render": {
+    "quality": "medium"
+  },
+  "display": {
+    "fps_cap_enabled": true
+  }
+}

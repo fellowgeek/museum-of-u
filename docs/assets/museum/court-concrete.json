@@ -1,0 +1,58 @@
+{
+  "acquired": "2026-11-25",
+  "source": "Poly Haven",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "materials": [
+    {
+      "id": "concrete_wall_009",
+      "artist": "Charlotte Baglioni",
+      "listing": "https://polyhaven.com/a/concrete_wall_009",
+      "maps": [
+        {
+          "path": "assets/materials/museum/concrete_wall_009/albedo.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_009/concrete_wall_009_diff_2k.jpg",
+          "bytes": 2573465,
+          "md5": "d6d3e7c2f475a43ee858cc82de533062"
+        },
+        {
+          "path": "assets/materials/museum/concrete_wall_009/normal.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_009/concrete_wall_009_nor_gl_2k.jpg",
+          "bytes": 2229634,
+          "md5": "90b0fc6f86c6bb04f15408fd9e2a50a3"
+        },
+        {
+          "path": "assets/materials/museum/concrete_wall_009/arm.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_009/concrete_wall_009_arm_1k.jpg",
+          "bytes": 896679,
+          "md5": "c904f122ef2a61f06b0d71b0c5ba6a85"
+        }
+      ]
+    },
+    {
+      "id": "smooth_concrete_floor",
+      "artist": "Dimitrios Savva",
+      "listing": "https://polyhaven.com/a/smooth_concrete_floor",
+      "maps": [
+        {
+          "path": "assets/materials/museum/smooth_concrete_floor/albedo.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/smooth_concrete_floor/smooth_concrete_floor_diff_2k.jpg",
+          "bytes": 3561275,
+          "md5": "3b9f88588c6fec0110f7e112163a8986"
+        },
+        {
+          "path": "assets/materials/museum/smooth_concrete_floor/normal.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/smooth_concrete_floor/smooth_concrete_floor_nor_gl_2k.jpg",
+          "bytes": 2819837,
+          "md5": "94895c9460504dc4e4a3275e9eb84aee"
+        },
+        {
+          "path": "assets/materials/museum/smooth_concrete_floor/arm.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/smooth_concrete_floor/smooth_concrete_floor_arm_1k.jpg",
+          "bytes": 627473,
+          "md5": "02b93f353a165c55f35ecc4505478e4c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e5ba9620-2f11-4767-b60f-1c487f048d79",
+  "assetBaseId": "dce17120-9b27-4f04-961d-bb87359e8272",
+  "name": "Flashlight",
+  "license": "royalty_free",
+  "isFree": true,
+  "author": "Vadim Gubey",
+  "retrieved": "2026-10-20",
+  "source_url": "https://www.blendkit.com/asset-gallery-detail/dce17120-9b27-4f04-961d-bb87359e8272/",
+  "license_url": "https://www.blendkit.com/docs/licenses/",
+  "license_faq": "https://www.blendkit.com/docs/licenses/licensing-faq/",
+  "source_sha256": "c56c6c9e219a81e6125990c37ddcf16c31546740fa69e0140fe84c1d82514c0a",
+  "runtime": "assets/models/blendkit/flashlight/flashlight.glb",
+  "modifications": [
+    "Centered length and reversed source X/Y to aim along Godot -Z; grounded source retained",
+    "Packed PBR and tangent normal maps resized from 2048 to 1024; authored UVs preserved",
+    "Blender displacement omitted; no added geometry or collision",
+    "VR mount lowers model center by 0.035 m, forward offset 0.04 m; spotlight at -0.19 m"
+  ],
+  "distribution_review": "Royalty Free game extraction condition unresolved for unencrypted exports; local evaluation only"
+}

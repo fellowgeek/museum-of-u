@@ -1,0 +1,619 @@
+{
+  "version": 1,
+  "license_evidence": [
+    {
+      "path": "third_party_assets/museum/licenses/polyhaven.html",
+      "bytes": 73016,
+      "sha256": "2904dda3b01b63b035b53dfc0f47eef48f4c1dc183397da0ffe719ee35a32902",
+      "download_url": "https://polyhaven.com/license"
+    },
+    {
+      "path": "third_party_assets/museum/licenses/ambientcg.html",
+      "bytes": 34349,
+      "sha256": "86d690c1384e979c84fcb607c66dcd4802ff75f917a2fbef1658add632d1b11b",
+      "download_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "path": "third_party_assets/museum/licenses/blenderkit.html",
+      "bytes": 96050,
+      "sha256": "272a777ae5ddafdfe476dac6eae54f936394fe957a37e2d8e3acdca501ba631c",
+      "download_url": "https://www.blendkit.com/docs/licenses/"
+    },
+    {
+      "path": "third_party_assets/museum/licenses/cc0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "download_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt"
+    }
+  ],
+  "assets": [
+    {
+      "id": "Concrete034",
+      "name": "Concrete 034",
+      "provider": "ambientCG",
+      "source_url": "https://ambientcg.com/a/Concrete034",
+      "license": "CC0-1.0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/ambientcg/Concrete034/Concrete034_2K-JPG.zip",
+          "bytes": 10598720,
+          "sha256": "fafd7cd3aee2b703abbb12b7810ef565ab76ac7ea3b1ea9a73b088e423e670b3",
+          "download_url": "https://ambientcg.com/get?file=Concrete034_2K-JPG.zip"
+        }
+      ],
+      "kind": "material",
+      "authors": [
+        "ambientCG"
+      ],
+      "dimensions_cm": [
+        110,
+        55
+      ],
+      "source_entry": "third_party_assets/museum/ambientcg/Concrete034/maps",
+      "runtime_path": "assets/materials/museum/Concrete034/material.tres",
+      "modifications": [
+        "Copied 2K color, OpenGL normal and roughness maps; world triplanar mapping; reduced normal strength. No displacement geometry."
+      ],
+      "tile_size_m": [
+        1.1,
+        0.55
+      ],
+      "tile_scale_note": "Provider dimensions used.",
+      "review_role": "Secondary architectural concrete",
+      "review_note": "Fine cast texture for plinths or occasional structural accents. Its source map is 2048 \u00d7 1024; preserve the 2:1 physical tile proportions.",
+      "texture_size_px": [
+        2048,
+        1024
+      ]
+    },
+    {
+      "id": "Marble012",
+      "name": "Marble 012",
+      "provider": "ambientCG",
+      "source_url": "https://ambientcg.com/a/Marble012",
+      "license": "CC0-1.0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/ambientcg/Marble012/Marble012_2K-JPG.zip",
+          "bytes": 14792073,
+          "sha256": "585c73d1e2dc8747074ef4fa4027795e3556fbe0fa43362c90c90b633f6956db",
+          "download_url": "https://ambientcg.com/get?file=Marble012_2K-JPG.zip"
+        }
+      ],
+      "kind": "material",
+      "authors": [
+        "ambientCG"
+      ],
+      "dimensions_cm": [
+        0,
+        0
+      ],
+      "source_entry": "third_party_assets/museum/ambientcg/Marble012/maps",
+      "runtime_path": "assets/materials/museum/Marble012/material.tres",
+      "modifications": [
+        "Copied 2K color, OpenGL normal and roughness maps; world triplanar mapping; reduced normal strength. No displacement geometry."
+      ],
+      "tile_size_m": [
+        1.0,
+        1.0
+      ],
+      "tile_scale_note": "1 m design assumption; provider dimensions unspecified.",
+      "review_role": "Marble floor candidate",
+      "review_note": "Soft cloudy mineral pattern, not a strong veined slab. Review roughness and visible repetition on a large floor before selecting it.",
+      "texture_size_px": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "id": "PaintedPlaster017",
+      "name": "Painted Plaster 017",
+      "provider": "ambientCG",
+      "source_url": "https://ambientcg.com/a/PaintedPlaster017",
+      "license": "CC0-1.0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/ambientcg/PaintedPlaster017/PaintedPlaster017_2K-JPG.zip",
+          "bytes": 14871615,
+          "sha256": "a61330b10b1aa58410f8b60632f667e7a6d84d521bbd85cec4c4de7136d282d2",
+          "download_url": "https://ambientcg.com/get?file=PaintedPlaster017_2K-JPG.zip"
+        }
+      ],
+      "kind": "material",
+      "authors": [
+        "ambientCG"
+      ],
+      "dimensions_cm": [
+        0,
+        0
+      ],
+      "source_entry": "third_party_assets/museum/ambientcg/PaintedPlaster017/maps",
+      "runtime_path": "assets/materials/museum/PaintedPlaster017/material.tres",
+      "modifications": [
+        "Copied 2K color, OpenGL normal and roughness maps; world triplanar mapping; reduced normal strength. No displacement geometry."
+      ],
+      "tile_size_m": [
+        1.0,
+        1.0
+      ],
+      "tile_scale_note": "1 m design assumption; provider dimensions unspecified.",
+      "review_role": "White gallery walls",
+      "review_note": "Subtle plaster texture; reduced normal strength. Start with this quiet wall finish behind photographs.",
+      "texture_size_px": [
+        2048,
+        1024
+      ]
+    },
+    {
+      "id": "ceramic_vase_01",
+      "name": "Ceramic Vase 01",
+      "provider": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/ceramic_vase_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/polyhaven/ceramic_vase_01/ceramic_vase_01_2k.gltf",
+          "bytes": 2706,
+          "sha256": "294f6c19f128ed5fa99225f02e00bdd5867cbc1f717fe98e8e09f3ae3191fb52",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/ceramic_vase_01/ceramic_vase_01_2k.gltf"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/ceramic_vase_01/textures/ceramic_vase_01_diff_2k.jpg",
+          "bytes": 110174,
+          "sha256": "fc1451c0cef35d5a47995f2d0c720bfcd8c3fcc987c1d965f41c1aae2d91099c",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_01/ceramic_vase_01_diff_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/ceramic_vase_01/textures/ceramic_vase_01_arm_2k.jpg",
+          "bytes": 200281,
+          "sha256": "cc2d1700280bb2aa09f4961f18a75eb81ffc502247654be809b87d0822a5d7b7",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_01/ceramic_vase_01_arm_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/ceramic_vase_01/textures/ceramic_vase_01_nor_gl_2k.jpg",
+          "bytes": 121367,
+          "sha256": "eb55418810a3a385658c8dda3da2fec3daba1990be1477728cda9778868de70a",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_01/ceramic_vase_01_nor_gl_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/ceramic_vase_01/ceramic_vase_01.bin",
+          "bytes": 272656,
+          "sha256": "56ffadcafff3f56538d04b0b43c06c9704baeec2ac3ec286ef01c313c82906f0",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/ceramic_vase_01/ceramic_vase_01.bin"
+        }
+      ],
+      "authors": [
+        "James Ray Cock"
+      ],
+      "kind": "model",
+      "source_entry": "third_party_assets/museum/polyhaven/ceramic_vase_01/ceramic_vase_01_2k.gltf",
+      "runtime_path": "assets/models/museum/ceramic_vase_01/ceramic_vase_01.glb",
+      "dimensions_m": [
+        0.20363447070121765,
+        0.20363633334636688,
+        0.4002682864665985
+      ],
+      "source_triangles_after_conversion": 10296,
+      "collision_dimensions_m": [
+        0.20363447070121765,
+        0.20363633334636688,
+        0.4002682864665985
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "review_role": "White ceramic display vase",
+      "review_note": "Small tabletop or niche piece. Use on a plinth; conservative box collision does not represent its hollow mouth.",
+      "godot_dimensions_m": [
+        0.203634470701218,
+        0.400268286466599,
+        0.203636333346367
+      ],
+      "godot_triangles": 10296
+    },
+    {
+      "id": "decorative_tree",
+      "name": "Decorative Urban Tree",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/c8af7417-b4d3-4cff-8a7a-b0afdb5a577f/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/decorative_tree/source_1k.blend",
+          "bytes": 8062649,
+          "sha256": "9d8790c6cefb3052981e75227b07b053a85a11ef3c3817fef6dc4314ffd066f2",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/d76c8dca-0c3d-4863-80bb-9d16cb99b859/",
+          "file_id": "d76c8dca-0c3d-4863-80bb-9d16cb99b859"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Davide Tirindelli"
+      ],
+      "asset_base_id": "c8af7417-b4d3-4cff-8a7a-b0afdb5a577f",
+      "version_id": "8775e08b-6ac7-4af3-86ad-9f3d56d65afd",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/decorative_tree/source_1k.blend",
+      "runtime_path": "assets/models/museum/decorative_tree/decorative_tree.glb",
+      "dimensions_m": [
+        1.79899001121521,
+        2.532601833343506,
+        4.199999809265137
+      ],
+      "source_triangles_after_conversion": 36173,
+      "collision_dimensions_m": [
+        1.3747246265411377,
+        1.3747241497039795,
+        0.6186257600784302
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Removed geometry-node ground scatter; simplified bark/soil to PBR; retained the bare deciduous silhouette; replaced procedural planter weathering with clean white material; reduced overall height to 4.2 m. Source preserved."
+      ],
+      "review_role": "Optional bare tree in a white planter",
+      "review_note": "This source has a bare deciduous silhouette. It is an optional sculptural accent, not the proposed lush atrium canopy. A leafy tree remains a future shopping item.",
+      "godot_dimensions_m": [
+        1.79899001121521,
+        4.19999980926514,
+        2.53260207176208
+      ],
+      "godot_triangles": 36173
+    },
+    {
+      "id": "garden_statue",
+      "name": "Statue (Photoscanned)",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/aeb4f866-cb00-4617-843d-d92507e6f5f1/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/garden_statue/source_1k.blend",
+          "bytes": 2089640,
+          "sha256": "b5d1dd27057596de92165f09b5ba41321203c908ef1330428381acde2b5b69f0",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/78f780fa-c323-4e3c-b734-1ebc0bb02e17/",
+          "file_id": "78f780fa-c323-4e3c-b734-1ebc0bb02e17"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Nik Kottmann"
+      ],
+      "asset_base_id": "aeb4f866-cb00-4617-843d-d92507e6f5f1",
+      "version_id": "ee35d370-01f6-4535-ba81-e9c5ff507a23",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/garden_statue/source_1k.blend",
+      "runtime_path": "assets/models/museum/garden_statue/garden_statue.glb",
+      "dimensions_m": [
+        0.8756682872772217,
+        0.7590578198432922,
+        1.7541799545288086
+      ],
+      "source_triangles_after_conversion": 41110,
+      "collision_dimensions_m": [
+        0.8756682872772217,
+        0.7590578198432922,
+        1.7541799545288086
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "review_role": "Full-height sculpture candidate",
+      "review_note": "A weathered, figurative stone statue. It is not clean white marble; review whether its subject and aged surface fit the museum.",
+      "godot_dimensions_m": [
+        0.875668287277222,
+        1.75417995452881,
+        0.759057819843292
+      ],
+      "godot_triangles": 41110
+    },
+    {
+      "id": "kloofendal_48d_partly_cloudy_puresky",
+      "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+      "provider": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/polyhaven/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+          "bytes": 5451493,
+          "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_48d_partly_cloudy_puresky_2k.hdr"
+        }
+      ],
+      "authors": [
+        "Greg Zaal",
+        "Jarod Guest"
+      ],
+      "kind": "sky",
+      "source_entry": "third_party_assets/museum/polyhaven/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+      "runtime_path": "assets/textures/museum/partly_cloudy_2k.hdr",
+      "modifications": [
+        "Unmodified 2K Radiance HDRI; static sky, no animated cloud layer."
+      ],
+      "review_role": "Blue sky with scattered clouds",
+      "review_note": "2K HDR panorama for the skylight direction. It is a sky resource, not implemented skylight geometry. Review cloud orientation and exposure inside the future gallery."
+    },
+    {
+      "id": "marble_bust_01",
+      "name": "Marble Bust 01",
+      "provider": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/marble_bust_01",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/polyhaven/marble_bust_01/marble_bust_01_2k.gltf",
+          "bytes": 2793,
+          "sha256": "40ca513e2ef617b0aaecc08653abc0a0fe18db30e04608d061ce96be7d78e7c6",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/marble_bust_01/marble_bust_01_2k.gltf"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/marble_bust_01/marble_bust_01.bin",
+          "bytes": 416608,
+          "sha256": "0bb757c1bd00bfe42005c84e7f76df98ce04a532e595a2ddda8a0335cd959e33",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/marble_bust_01/marble_bust_01.bin"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/marble_bust_01/textures/marble_bust_01_rough_2k.jpg",
+          "bytes": 652231,
+          "sha256": "c9280a999c340b82baf06ab3064e3b71786bb328515106595433c63f02703780",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/marble_bust_01/marble_bust_01_rough_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/marble_bust_01/textures/marble_bust_01_diff_2k.jpg",
+          "bytes": 524864,
+          "sha256": "06b3a65f41942399f78a38a69dc4448c1c84b59f97390ace1fa4711baaef62df",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/marble_bust_01/marble_bust_01_diff_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/marble_bust_01/textures/marble_bust_01_nor_gl_2k.jpg",
+          "bytes": 426860,
+          "sha256": "ab9b989193741d8c2c4de66db3a148c8e88325dedc0158c9ecf3e39a9d636aa9",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/marble_bust_01/marble_bust_01_nor_gl_2k.jpg"
+        }
+      ],
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "kind": "model",
+      "source_entry": "third_party_assets/museum/polyhaven/marble_bust_01/marble_bust_01_2k.gltf",
+      "runtime_path": "assets/models/museum/marble_bust_01/marble_bust_01.glb",
+      "dimensions_m": [
+        0.2717496156692505,
+        0.299713671207428,
+        0.5149431824684143
+      ],
+      "source_triangles_after_conversion": 17456,
+      "collision_dimensions_m": [
+        0.2717496156692505,
+        0.299713671207428,
+        0.5149431824684143
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "review_role": "Classical marble bust",
+      "review_note": "Approximately half a metre tall; intended for a plinth. A useful classical accent without consuming a photo wall.",
+      "godot_dimensions_m": [
+        0.27174961566925,
+        0.514943182468414,
+        0.299713671207428
+      ],
+      "godot_triangles": 17456
+    },
+    {
+      "id": "planter_pot_clay",
+      "name": "Planter Pot Clay",
+      "provider": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/planter_pot_clay",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/polyhaven/planter_pot_clay/planter_pot_clay_2k.gltf",
+          "bytes": 2813,
+          "sha256": "04d36b78db26de0771456fb88dd5f07db2e2b5b1ab15b81056159bac6ef89299",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/planter_pot_clay/planter_pot_clay_2k.gltf"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/planter_pot_clay/textures/planter_pot_clay_arm_2k.jpg",
+          "bytes": 2311213,
+          "sha256": "0f315973c8126a62261660b28b45d7727628a9b3e912c9fd435f99dfd309a25b",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/planter_pot_clay/planter_pot_clay_arm_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/planter_pot_clay/planter_pot_clay.bin",
+          "bytes": 78096,
+          "sha256": "effd0a038a75a054e55e2f5f71a84c57c1c6efc4e453ae3e62d4ce5167a2913c",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/planter_pot_clay/planter_pot_clay.bin"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/planter_pot_clay/textures/planter_pot_clay_diff_2k.jpg",
+          "bytes": 2097198,
+          "sha256": "df68fcd5f8be67b2e61f82619a60de71b21176df1e4d19afc2635bc9fc1c70d3",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/planter_pot_clay/planter_pot_clay_diff_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/planter_pot_clay/textures/planter_pot_clay_nor_gl_2k.jpg",
+          "bytes": 1469255,
+          "sha256": "db5ec3351dc70c1148ec11c62abc9613ffb87534e3da4475df391b6589dc41fb",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/planter_pot_clay/planter_pot_clay_nor_gl_2k.jpg"
+        }
+      ],
+      "authors": [
+        "Amal Kumar"
+      ],
+      "kind": "model",
+      "source_entry": "third_party_assets/museum/polyhaven/planter_pot_clay/planter_pot_clay_2k.gltf",
+      "runtime_path": "assets/models/museum/planter_pot_clay/planter_pot_clay.glb",
+      "dimensions_m": [
+        0.2659967243671417,
+        0.2634630501270294,
+        0.22187034785747528
+      ],
+      "source_triangles_after_conversion": 3080,
+      "collision_dimensions_m": [
+        0.2659967243671417,
+        0.2634630501270294,
+        0.22187034785747528
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "review_role": "Small terracotta flower pot",
+      "review_note": "A warm, weathered accent rather than a white architectural planter. No flowers are included; the interior has no walkable collision.",
+      "godot_dimensions_m": [
+        0.265996724367142,
+        0.221870347857475,
+        0.263463050127029
+      ],
+      "godot_triangles": 3080
+    },
+    {
+      "id": "potted_plant_02",
+      "name": "Potted Plant 02",
+      "provider": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "source import and GPU views checked; art/world-placement/headset approval pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/polyhaven/potted_plant_02/potted_plant_02_2k.gltf",
+          "bytes": 6653,
+          "sha256": "80ab49cb61737244f50b805ddde3dd64e461b2a244817f8882e95a97c916d158",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/potted_plant_02/potted_plant_02_2k.gltf"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/potted_plant_02/textures/potted_plant_02_leaves_diff_2k.jpg",
+          "bytes": 584084,
+          "sha256": "f70de9a4b735b740e79d4e7720a47eae5e2bb4a289880cdae5905d156223bd7d",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_02/potted_plant_02_leaves_diff_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/potted_plant_02/textures/potted_plant_02_leaves_nor_gl_2k.jpg",
+          "bytes": 481780,
+          "sha256": "2ae648b12ea457fb720f9adc6f8dc9feb8d5409e43f3b9f2ce7f089b3eef12f6",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_02/potted_plant_02_leaves_nor_gl_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/potted_plant_02/textures/potted_plant_02_pot_diff_2k.jpg",
+          "bytes": 596006,
+          "sha256": "21672040b5de49e7dae07452431b4fe5cf401494f5ab5157b5f54a146cc68383",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_02/potted_plant_02_pot_diff_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/potted_plant_02/potted_plant_02.bin",
+          "bytes": 1852244,
+          "sha256": "9c9812482c78a59789ed32fa842b4cbd9365e09c900c31ebb998e5efe627fe97",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_02/potted_plant_02.bin"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/potted_plant_02/textures/potted_plant_02_leaves_rough_2k.jpg",
+          "bytes": 435284,
+          "sha256": "399e61a82069b3e344cece76c128f84a664dd44719331450877b671906e01e27",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_02/potted_plant_02_leaves_rough_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/potted_plant_02/textures/potted_plant_02_pot_nor_gl_2k.jpg",
+          "bytes": 494387,
+          "sha256": "8e8c2e96de90e793712a9db8a6cea7a38f7fd5ec489b8134b586a42ebbbfcb11",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_02/potted_plant_02_pot_nor_gl_2k.jpg"
+        },
+        {
+          "path": "third_party_assets/museum/polyhaven/potted_plant_02/textures/potted_plant_02_pot_rough_2k.jpg",
+          "bytes": 426559,
+          "sha256": "c1f341bfa5e610dab2fd31aad4068fa20cf957b098912da5949bca996d7649bf",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_02/potted_plant_02_pot_rough_2k.jpg"
+        }
+      ],
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "kind": "model",
+      "source_entry": "third_party_assets/museum/polyhaven/potted_plant_02/potted_plant_02_2k.gltf",
+      "runtime_path": "assets/models/museum/potted_plant_02/potted_plant_02.glb",
+      "dimensions_m": [
+        0.7011570334434509,
+        0.6573866009712219,
+        0.8411787152290344
+      ],
+      "source_triangles_after_conversion": 16576,
+      "collision_dimensions_m": [
+        0.4741479754447937,
+        0.4741479456424713,
+        0.3361419439315796
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Reduced the dense soil mesh to approximately 700 faces; retained leaf and pot geometry."
+      ],
+      "review_role": "Lush indoor foliage",
+      "review_note": "A compact leafy plant in a terracotta pot. Pot-only collision leaves foliage unobstructed. Review leaf edges and silhouette in the headset before final placement.",
+      "godot_dimensions_m": [
+        0.701157033443451,
+        0.841178715229034,
+        0.657386600971222
+      ],
+      "godot_triangles": 16576
+    }
+  ]
+}

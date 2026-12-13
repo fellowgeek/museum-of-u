@@ -1,0 +1,53 @@
+# Godot cache; keep source .import settings and .uid files in Git.
+.godot/
+
+# macOS / OS metadata
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.tmp
+*.log
+*.blend[0-9]*
+
+# Local launch settings (share reusable presets under configs/).
+/museum.settings.json
+/backrooms.settings.json
+/music.mp3
+/music.mp3.import
+/music[12].mp3
+/music[12].mp3.import
+
+# Optional portable photo libraries stay local.
+/photos/
+/Photos/
+
+# Build exports stay local. Keep the Godot scan guard.
+/build/*
+!/build/.gdignore
+
+# Licensed authoring inputs and their local Godot scan guard.
+/third_party_assets/
+
+# Generated capture output; fixed camera poses are test inputs.
+/captures/*
+!/captures/.gdignore
+!/captures/visual/
+/captures/visual/*
+!/captures/visual/poses_1930.json
+!/captures/visual/poses_1947.json
+/screenshot*.png
+/screenshot*.png.import
+/actual_ingame.png
+/actual_ingame.png.import
+/bug-reports/
+/screenshots/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# MCP Memory local database
+.mcp_memory/
+
+

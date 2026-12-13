@@ -1,0 +1,72 @@
+{
+  "files": [
+    {
+      "source": "player_opens_the_doo_#2-1792592153117.wav",
+      "source_sha256": "08e71c3ee709f841d0c71b08550bc27a024327c66b6078885bcc80a2a930fd91",
+      "runtime": "assets/audio/events/door_open_01.wav",
+      "runtime_sha256": "bdab467edb92acb7ec8aa98ce62b606d3bd5668d07fdf330646818d0cd36e9ab",
+      "seconds": 1.2,
+      "peak_time": 0.30604166666666666,
+      "source_full_scale_samples": 0,
+      "gain_db": -4.902583822830006,
+      "processing": "Stereo average; attenuation only to -9 dBFS peak; 2ms in/20ms out fades; timing retained"
+    },
+    {
+      "source": "player_opens_the_doo_#3-1792592149105.wav",
+      "source_sha256": "76730e9749f1ae0d2ebe346464b52f34384fa6fb7aa4bfa3b7646751ae636171",
+      "runtime": "assets/audio/events/door_open_02.wav",
+      "runtime_sha256": "26f350213678acb9bdf4802a4d638bc71051324a52bef73fa8570298a923f697",
+      "seconds": 1.2,
+      "peak_time": 0.1543125,
+      "source_full_scale_samples": 0,
+      "gain_db": -5.01465864971177,
+      "processing": "Stereo average; attenuation only to -9 dBFS peak; 2ms in/20ms out fades; timing retained"
+    },
+    {
+      "source": "player_opens_the_doo_#4-1792592136052.wav",
+      "source_sha256": "2bd8a087a1d18c8e8d620462b7b58da8a7775b101d344b363e44dbd6b8674cc1",
+      "runtime": "assets/audio/events/door_open_03.wav",
+      "runtime_sha256": "6056fb690fe05e8765fc7976d157e19913b9c3add8db4544a935aec0e6cc6757",
+      "seconds": 1.2,
+      "peak_time": 0.07210416666666666,
+      "source_full_scale_samples": 0,
+      "gain_db": -4.810539973387479,
+      "processing": "Stereo average; attenuation only to -9 dBFS peak; 2ms in/20ms out fades; timing retained"
+    },
+    {
+      "source": "player_closes_the_do_#1-1792592185715.wav",
+      "source_sha256": "536a8cfc707d5934ad38b339ca93ae1489c049c3ac513ef51e6e6007bf6908d2",
+      "runtime": "assets/audio/events/door_close.wav",
+      "runtime_sha256": "71c2b9c17aaa656f4dab637fd4e81f047e44053b1a0178f942c7c33dfc09bc73",
+      "seconds": 1.2,
+      "peak_time": 0.130125,
+      "source_full_scale_samples": 177,
+      "gain_db": -9.000265076360378,
+      "processing": "Stereo average; attenuation only to -9 dBFS peak; 2ms in/20ms out fades; timing retained"
+    },
+    {
+      "source": "failed_to_open_the_d_#3-1792592882138.wav",
+      "source_sha256": "d50520ecb8e62e1056e5548598aa952119654e1f906ec8dc94c3e25e7bba98a8",
+      "runtime": "assets/audio/events/door_blocked_01.wav",
+      "runtime_sha256": "9bb474ae04a48942679d8f9962ae20a801f3e33fae7faa1de3f10ffb4931bb7c",
+      "seconds": 0.4865,
+      "peak_time": 0.0022083333333333334,
+      "source_full_scale_samples": 0,
+      "gain_db": 0.0,
+      "processing": "Stereo average; attenuation only to -9 dBFS peak; 2ms in/20ms out fades; timing retained"
+    },
+    {
+      "source": "failed_to_open_the_d_#4-1792592920487.wav",
+      "source_sha256": "556cbda3dee6630a678c638457b788b2f3159ddb8c4722180c8fac985fdf430d",
+      "runtime": "assets/audio/events/door_blocked_02.wav",
+      "runtime_sha256": "4a2c942c8112a7dd6f471302f2abb1dd66bdc58c91a6524d0e7ba09a3eaa2169",
+      "seconds": 0.4865,
+      "peak_time": 0.022604166666666668,
+      "source_full_scale_samples": 0,
+      "gain_db": 0.0,
+      "processing": "Stereo average; attenuation only to -9 dBFS peak; 2ms in/20ms out fades; timing retained"
+    }
+  ],
+  "rights": "User-supplied AI-generated audio",
+  "listening": "In-game perceived mix requires player feedback"
+}

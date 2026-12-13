@@ -1,0 +1,154 @@
+{
+  "assets": [
+    {
+      "id": "island_tree_02",
+      "name": "Island Tree 02",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/0ed7ff81-715c-42bf-b799-a9e650cb5c98/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Placed in the first museum draft; source geometry/import checks passed; Erfan appearance and physical-headset review pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/island_tree_02/source_1k.blend",
+          "bytes": 7551156,
+          "sha256": "bae01638607ed6b9af178f8d3f077f84524bef27e0ea664aa042788e365ecbab",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/d36693d4-b5f4-486b-b7a8-f6ebcc258481/",
+          "file_id": "d36693d4-b5f4-486b-b7a8-f6ebcc258481"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "0ed7ff81-715c-42bf-b799-a9e650cb5c98",
+      "version_id": "b6803074-9119-4a78-8e14-4552373f12bb",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/island_tree_02/source_1k.blend",
+      "runtime_path": "assets/models/museum/island_tree_02/island_tree_02.glb",
+      "dimensions_m": [
+        3.529449939727783,
+        4.209638595581055,
+        3.3132853507995605
+      ],
+      "source_triangles_after_conversion": 59780,
+      "collision_dimensions_m": [
+        3.529449939727783,
+        4.209638595581055,
+        3.3132853507995605
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Reduced scanned trunk to 55% and tiny foliage/branch prototype meshes to 50/28 polygon targets before realizing Geometry Nodes; excluded prototype objects from export. Preserved textures and source. Conservative full-tree collision is kept out of walking routes; headset silhouette review pending."
+      ],
+      "godot_measurements": {
+        "dimensions_m": [
+          3.52944993972778,
+          3.31328535079956,
+          4.20963859558105
+        ],
+        "id": "island_tree_02",
+        "kind": "model",
+        "triangles": 59780
+      },
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/island_tree_02-0.jpg",
+          "sha256": "f496d4196a99cc4e275dd2b02c5445694958b840fde2074c9337358fa5b19c2d",
+          "kind": "actual Godot source GPU capture"
+        },
+        {
+          "path": "docs/assets/museum/images/island_tree_02-1.jpg",
+          "sha256": "eafe0621fa9708d0bc16141257b92d15c4b5339b221aa87ae0482f4db7dee846",
+          "kind": "actual Godot source GPU capture"
+        },
+        {
+          "path": "docs/assets/museum/images/island_tree_02-2.jpg",
+          "sha256": "9c54b07347a0d928da226627f1fb1536989c43ef8d61632d982ff2ee0f86a79a",
+          "kind": "actual Godot source GPU capture"
+        }
+      ],
+      "runtime_sha256": "87b98917123f76e69ae4ca53fe8dd4c97f3ffbec802791a7434c16bbd83ae96e"
+    },
+    {
+      "id": "decorative_vases",
+      "name": "Pair of decorative vases",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/c38b4c4a-a319-4c29-819e-40fc173dabcf/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Placed in the first museum draft; source geometry/import checks passed; Erfan appearance and physical-headset review pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/decorative_vases/source_1k.blend",
+          "bytes": 1382603,
+          "sha256": "07a3501a480f09be39fba31383afcce199391e648a7f9c45c015f2f870d7d337",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/ef8997c5-4fc3-436c-8848-3d21d1b879a3/",
+          "file_id": "ef8997c5-4fc3-436c-8848-3d21d1b879a3"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Flareworks Studio"
+      ],
+      "asset_base_id": "c38b4c4a-a319-4c29-819e-40fc173dabcf",
+      "version_id": "67e59b8e-771f-4fba-997d-3875ae8c2088",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/decorative_vases/source_1k.blend",
+      "runtime_path": "assets/models/museum/decorative_vases/decorative_vases.glb",
+      "dimensions_m": [
+        0.38050246238708496,
+        0.7541528940200806,
+        0.7000041007995605
+      ],
+      "source_triangles_after_conversion": 45312,
+      "collision_dimensions_m": [
+        0.38050246238708496,
+        0.7541528940200806,
+        0.7000041007995605
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Limited bevel to two segments for small decorative objects; retained both vases as one source pair."
+      ],
+      "godot_measurements": {
+        "dimensions_m": [
+          0.380502462387085,
+          0.700004100799561,
+          0.754152894020081
+        ],
+        "id": "decorative_vases",
+        "kind": "model",
+        "triangles": 45312
+      },
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/decorative_vases-0.jpg",
+          "sha256": "d5e0e6adb1036f0eebd82ae99acd52b8fb2d954e128c9a7eb9433d7e42425306",
+          "kind": "actual Godot source GPU capture"
+        },
+        {
+          "path": "docs/assets/museum/images/decorative_vases-1.jpg",
+          "sha256": "10043242c9a4d9f5b84b90d47e99a402a9d19693473b4ab0e36f2550fbaf96ee",
+          "kind": "actual Godot source GPU capture"
+        },
+        {
+          "path": "docs/assets/museum/images/decorative_vases-2.jpg",
+          "sha256": "8bf8d272ca19036886becf1ac746d3a169d94788525bf6abf7daee5940ac8e84",
+          "kind": "actual Godot source GPU capture"
+        }
+      ],
+      "runtime_sha256": "bd542c6036b8086de49c62f5a85678b2bf81c73895c58463f84bd73920aef70f"
+    }
+  ]
+}

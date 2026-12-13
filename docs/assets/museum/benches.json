@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "acquired_on": "2026-11-12",
+  "license_evidence": [
+    {
+      "path": "third_party_assets/museum/licenses/blenderkit-benches-2026-11-12.html",
+      "bytes": 96050,
+      "sha256": "272a777ae5ddafdfe476dac6eae54f936394fe957a37e2d8e3acdca501ba631c",
+      "download_url": "https://www.blendkit.com/docs/licenses/"
+    }
+  ],
+  "assets": [
+    {
+      "id": "marina_bench",
+      "name": "Marina Bench without Backrest",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/722988c3-67ad-497d-84ea-7b5408b05d38/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Placed in the museum; source headless/GPU checks passed; Erfan appearance and physical-headset review pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/marina_bench/source_1k.blend",
+          "bytes": 2851837,
+          "sha256": "2d10a31e2787070b2c9759f0bf0080302b109aa6628736f25964411f53f60cb2",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/dee6a2df-dd4f-4ce4-860b-88c296c9118d/",
+          "file_id": "dee6a2df-dd4f-4ce4-860b-88c296c9118d"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "FortaMesh Moezi"
+      ],
+      "asset_base_id": "722988c3-67ad-497d-84ea-7b5408b05d38",
+      "version_id": "15de79c9-4bf4-43c9-90c1-b125ca19b9c8",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/marina_bench/source_1k.blend",
+      "rotation_z_degrees": 90,
+      "runtime_path": "assets/models/museum/marina_bench/marina_bench.glb",
+      "dimensions_m": [
+        1.8999998569488525,
+        0.45659759640693665,
+        0.5199692249298096
+      ],
+      "source_triangles_after_conversion": 5992,
+      "collision_dimensions_m": [
+        1.8999998569488525,
+        0.45659759640693665,
+        0.5199692249298096
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Corrected Golden Oak to nonmetallic wood and reduced normal strength to 0.25 for gallery lighting; retained source color, roughness and UV textures.",
+        "Rotated 90 degrees around Blender Z to align the bench length with runtime X; preserved physical scale."
+      ],
+      "godot_measurements": {
+        "dimensions_m": [
+          1.89999985694885,
+          0.51996922492981,
+          0.456597596406937
+        ],
+        "id": "marina_bench",
+        "kind": "model",
+        "triangles": 5992
+      },
+      "runtime_sha256": "55b8fb973bbbb545b77e870335db5f1462c1e19aae01e2319787fa9377cd207e",
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/marina_bench-0.jpg",
+          "sha256": "313629965835cdbc2980cc4c62122eada3952b32e52ef658d9be3aecb4ff1588",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/marina_bench-1.jpg",
+          "sha256": "c849e96d7f2599d64a7ea67d3522bdaebe877f9b7bb08d5e1691aaab5c5d090a",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/marina_bench-2.jpg",
+          "sha256": "b24f7a515e8e6232ec2124f0aab8bcb2b75f3a60f2130f70c54ef868dd54fb4c",
+          "kind": "actual Godot source GPU render"
+        }
+      ],
+      "runtime_textures": [
+        {
+          "path": "assets/models/museum/marina_bench/marina_bench_Metal_basecolor.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "ef5c4ecf1cce0c228d8c9a74e79a050c9dde0eaf5027ca95e5839127fc1f12ad"
+        },
+        {
+          "path": "assets/models/museum/marina_bench/marina_bench_Metal_normal.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "ee15c4b493c3a71079ffb8de67d01f544b282adb8fa23424f58069e53d7ffac9"
+        },
+        {
+          "path": "assets/models/museum/marina_bench/marina_bench_Metal_roughness.png",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "c5d0b2a102fdb55dc9f4fb7872b4c3ee0c96e4f4bf26449802fff555f97c394d"
+        },
+        {
+          "path": "assets/models/museum/marina_bench/marina_bench_bump_wood_05k.jpg",
+          "dimensions_px": [
+            256,
+            256
+          ],
+          "sha256": "baa0fa2b171b251c682935c222c6f9e38fe0ef892692f1b1624681443f8fca7f"
+        },
+        {
+          "path": "assets/models/museum/marina_bench/marina_bench_oak-wood-4_diffuse.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "15746b895a3317d05e3dad8d2c77080ab2bbd721bf4b7ba3b5a294215898db83"
+        },
+        {
+          "path": "assets/models/museum/marina_bench/marina_bench_oak-wood-4_roughness.png",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "a45eb84e67de23a49a199f3dea6c01c19bd47d8bf4b274e2b521fd7a1dbb915b"
+        }
+      ]
+    },
+    {
+      "id": "loft_bench",
+      "name": "Bench Alley Loft Classic",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/c07eef6b-349e-487a-8315-c58fe9aa1d44/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Placed in the museum; source headless/GPU checks passed; Erfan appearance and physical-headset review pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/loft_bench/source_1k.blend",
+          "bytes": 1533344,
+          "sha256": "a7b40925e1d4e2983bcf6f828242ebe64fe540a505fa36400ff44af81f3e2829",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/3e3be7ca-b3cb-4968-87b7-1e0bcd33cf45/",
+          "file_id": "3e3be7ca-b3cb-4968-87b7-1e0bcd33cf45"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "FortaMesh Moezi"
+      ],
+      "asset_base_id": "c07eef6b-349e-487a-8315-c58fe9aa1d44",
+      "version_id": "63eac485-d278-45ff-a8f8-e9dd254f4f6b",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/loft_bench/source_1k.blend",
+      "runtime_path": "assets/models/museum/loft_bench/loft_bench.glb",
+      "dimensions_m": [
+        1.2499998807907104,
+        0.4551016688346863,
+        0.9000933170318604
+      ],
+      "source_triangles_after_conversion": 17048,
+      "collision_dimensions_m": [
+        1.2499998807907104,
+        0.4551016688346863,
+        0.9000933170318604
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "godot_measurements": {
+        "dimensions_m": [
+          1.24999988079071,
+          0.90009331703186,
+          0.455101668834686
+        ],
+        "id": "loft_bench",
+        "kind": "model",
+        "triangles": 17048
+      },
+      "runtime_sha256": "a7f2196c1249f567aea3392ab81c126039bcb760045d722ccd9e0a1a7e213e2f",
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/loft_bench-0.jpg",
+          "sha256": "6f3f0e3a8b0694222862e983bcb2a929278b63e1f9f1a78f38ecfe4fa68032d5",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/loft_bench-1.jpg",
+          "sha256": "a53e938c78258fce31b859e7348c7e2e09b4ce61272d7d85c34769d39b823d48",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/loft_bench-2.jpg",
+          "sha256": "a0b797d7863ce713bb5d48191dcb293859566c8900318ae2f220610e341db04d",
+          "kind": "actual Godot source GPU render"
+        }
+      ],
+      "runtime_textures": [
+        {
+          "path": "assets/models/museum/loft_bench/loft_bench_Park bench-Metal.001_Metallic-Park bench-Metal.png",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "f771d73a6f70bdd89cdec3031210a69751ad4bfbe423e270288bc399292cc830"
+        },
+        {
+          "path": "assets/models/museum/loft_bench/loft_bench_Park bench-Metal.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "aa954cc995f1b12c57ef60bbc8b3c4695e6263e622537887d6c3b45a9834f88a"
+        },
+        {
+          "path": "assets/models/museum/loft_bench/loft_bench_Park bench-Metal_4.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "d34e2a66a688e51d4e4853f30c4b868408c808f7e40e5be30d310b6d51a1ebaf"
+        },
+        {
+          "path": "assets/models/museum/loft_bench/loft_bench_Park bench-Metal_BaseColor.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "0df69c03cac709c996bfcbf7e60d618edff1759680510eb20aa433e1fda1b34f"
+        },
+        {
+          "path": "assets/models/museum/loft_bench/loft_bench_Park bench-Metal_Metallic-Park bench-Metal_Roughness.png",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "5384c964ed51864c83b6b57087d4e3959be7a1229ddf5c12884288c029281b1c"
+        },
+        {
+          "path": "assets/models/museum/loft_bench/loft_bench_Park bench-Metal_Normal.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "b00bd20b2029fcfe5e06e864b19968aa1b007136791b3d599405f3a8af0c3a0d"
+        }
+      ]
+    }
+  ]
+}

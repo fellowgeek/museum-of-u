@@ -1,0 +1,473 @@
+{
+  "assets": [
+    {
+      "id": "utility_ladder",
+      "name": "Wooden Ladder",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/0c84a4ec-b14b-4b1f-acfe-16e5e2043801/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Placed in the museum; source checks and GPU review passed; Erfan appearance/headset review pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/utility_ladder/source_1k.blend",
+          "bytes": 5122112,
+          "sha256": "9605acbb9cae4ddc2cdffbdba0e5ecacf1a345fb3db0f5f6064fb21541445d49",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/54939765-6a03-492d-b1ec-89ae355e29b4/",
+          "file_id": "54939765-6a03-492d-b1ec-89ae355e29b4"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "0c84a4ec-b14b-4b1f-acfe-16e5e2043801",
+      "version_id": "d123b687-dde8-4a25-adc7-df2abc94562b",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/utility_ladder/source_1k.blend",
+      "runtime_path": "assets/models/museum/utility_ladder/utility_ladder.glb",
+      "dimensions_m": [
+        0.5,
+        0.9591718316078186,
+        1.3349231481552124
+      ],
+      "source_triangles_after_conversion": 8492,
+      "collision_dimensions_m": [
+        0.5,
+        0.9591718316078186,
+        1.3349231481552124
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "godot_measurements": {
+        "dimensions_m": [
+          0.5,
+          1.33492314815521,
+          0.959171891212463
+        ],
+        "id": "utility_ladder",
+        "kind": "model",
+        "triangles": 8492
+      },
+      "runtime_sha256": "47fcb32dc29365a28440f7a4189d90573cb446e13233a0f3b38f0b2b4c8075df",
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/utility_ladder-0.jpg",
+          "sha256": "4d7e0e3185f4ce0a544fffe43abe523d56a5d6e4c8d210d92d1e999d06aef18d",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/utility_ladder-1.jpg",
+          "sha256": "716380c6619ca09b9ba1315b45e889fb7f49a66e57049285f20dcf2a81720ab7",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/utility_ladder-2.jpg",
+          "sha256": "e91bcc8bb4a87a42df1cbd0e67956b9eb9e0cba3167d85da464d5819d4679bb4",
+          "kind": "actual Godot source GPU render"
+        }
+      ],
+      "runtime_textures": [
+        {
+          "path": "assets/models/museum/utility_ladder/utility_ladder_wooden_ladder_diff_4k.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "1299833f4a4abaeb9cf72e3786140c5a02611ad54b39582a7eeb3f0d119b720c"
+        },
+        {
+          "path": "assets/models/museum/utility_ladder/utility_ladder_wooden_ladder_metal-wooden_ladder_rough.png",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "3dfd496c9c9a9d45b51da87fa2402bbcca9ee3761735589b324f83b915dea1fc"
+        },
+        {
+          "path": "assets/models/museum/utility_ladder/utility_ladder_wooden_ladder_nor_gl.png",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "19a036fc2a93946cd42014ad9dff0d183fe0cf4aafd37bca97f04ca99bd5b0c0"
+        }
+      ]
+    },
+    {
+      "id": "archive_box",
+      "name": "Cardboard Box SQ01",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/a5cd4142-45df-4e60-bd96-48e938eb51eb/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Placed in the museum; source checks and GPU review passed; Erfan appearance/headset review pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/archive_box/source_1k.blend",
+          "bytes": 899218,
+          "sha256": "e5e5bfea489475bbf94ce8368bd917a57700ff1218157dc67dfded42e82c2d53",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/ae06f499-984a-46b0-a4c6-e843349363f9/",
+          "file_id": "ae06f499-984a-46b0-a4c6-e843349363f9"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "SaschQuasch a.k.a Pawel Fieduna"
+      ],
+      "asset_base_id": "a5cd4142-45df-4e60-bd96-48e938eb51eb",
+      "version_id": "b863f961-9644-4b69-8743-c06901e4e8aa",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/archive_box/source_1k.blend",
+      "runtime_path": "assets/models/museum/archive_box/archive_box.glb",
+      "dimensions_m": [
+        0.7533730268478394,
+        0.39251771569252014,
+        0.3072625696659088
+      ],
+      "source_triangles_after_conversion": 628,
+      "collision_dimensions_m": [
+        0.7533730268478394,
+        0.39251771569252014,
+        0.3072625696659088
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "godot_measurements": {
+        "dimensions_m": [
+          0.753373026847839,
+          0.307262569665909,
+          0.39251771569252
+        ],
+        "id": "archive_box",
+        "kind": "model",
+        "triangles": 628
+      },
+      "runtime_sha256": "6e63122bebfc0b5c1f9e3250a37b2315a4115b5dbe1aba287c6334c91b0944d8",
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/archive_box-0.jpg",
+          "sha256": "b0228239ec2d23c5a021bcbca7075f642b3aa52ff765b93481d452991c8f83d8",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/archive_box-1.jpg",
+          "sha256": "c76d7a117697be5e8e17235ca3526fcf09f53b3deb94b9ea2ecc07dbfd4c6c7b",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/archive_box-2.jpg",
+          "sha256": "95438a1c8328fdd167c78e07ae6e3e9bfd7c958879215735b43f7ccf00224630",
+          "kind": "actual Godot source GPU render"
+        }
+      ],
+      "runtime_textures": [
+        {
+          "path": "assets/models/museum/archive_box/archive_box_Cardboard Box SQ01 512x1024 Diffuse.png",
+          "dimensions_px": [
+            1024,
+            512
+          ],
+          "sha256": "8af013c159b260a83e9a1f429909c63115aafb6339ef221a838026b24de837db"
+        },
+        {
+          "path": "assets/models/museum/archive_box/archive_box_Cardboard Box SQ01 512x1024 Roughness.png",
+          "dimensions_px": [
+            1024,
+            512
+          ],
+          "sha256": "1e290f3c63768c1753a275805859790eac16bc4e9643c7ce586f3199b41c93bc"
+        },
+        {
+          "path": "assets/models/museum/archive_box/archive_box_Cardboard Box SQ01 512x1024 SQ01 Normal.jpg",
+          "dimensions_px": [
+            1024,
+            512
+          ],
+          "sha256": "9c9adf441196d7e14669ad9935aef879f4e1c43594022bbc5c2fc77c803beb3a"
+        }
+      ]
+    },
+    {
+      "id": "watering_can",
+      "name": "Watering Can Metal 01",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/1cecf8ac-8b4a-4a1b-95d2-e6e6c3bcd536/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Placed in the museum; source checks and GPU review passed; Erfan appearance/headset review pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/watering_can/source_1k.blend",
+          "bytes": 6494834,
+          "sha256": "14fb89471153623010e607aed87570d6866ee5b78dac450cceba0c89edf7b60b",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/06d5a68b-b6aa-49a7-899c-2d6871581100/",
+          "file_id": "06d5a68b-b6aa-49a7-899c-2d6871581100"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "1cecf8ac-8b4a-4a1b-95d2-e6e6c3bcd536",
+      "version_id": "36f29cf5-8e1d-450d-9c45-5f2176d4eedb",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/watering_can/source_1k.blend",
+      "runtime_path": "assets/models/museum/watering_can/watering_can.glb",
+      "dimensions_m": [
+        0.19101858139038086,
+        0.45233607292175293,
+        0.1968185305595398
+      ],
+      "source_triangles_after_conversion": 11837,
+      "collision_dimensions_m": [
+        0.19101858139038086,
+        0.45233607292175293,
+        0.1968185305595398
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export."
+      ],
+      "godot_measurements": {
+        "dimensions_m": [
+          0.191018581390381,
+          0.19681853055954,
+          0.452336072921753
+        ],
+        "id": "watering_can",
+        "kind": "model",
+        "triangles": 11837
+      },
+      "runtime_sha256": "019d3a36e93e0f265ff45f11163a78151bce496e316e73c00790801224da104a",
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/watering_can-0.jpg",
+          "sha256": "fb040712df048ec41a199674b2fa463a7886865568b57370ca578f81179691ed",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/watering_can-1.jpg",
+          "sha256": "756c77da36a0885deba30793bd1d3de2fbe89fc0542146ea7577548846cca4ec",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/watering_can-2.jpg",
+          "sha256": "c1a2b5e4606300b0585978e26add00a63f31cb510cc2a1b95313fa79459fdb2f",
+          "kind": "actual Godot source GPU render"
+        }
+      ],
+      "runtime_textures": [
+        {
+          "path": "assets/models/museum/watering_can/watering_can_watering_can_metal_01_diff_8k.jpg",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "c3b8f1bea0f7ba84e154c72d7980f8f4107b0ae14dfe0f05b866d279829c8f23"
+        },
+        {
+          "path": "assets/models/museum/watering_can/watering_can_watering_can_metal_01_metal-watering_can_metal_01_rough.png",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "8c54f69f20159755653d8677704b0180f19707b96c4856af48220e777375b4e4"
+        },
+        {
+          "path": "assets/models/museum/watering_can/watering_can_watering_can_metal_01_nor_gl.png",
+          "dimensions_px": [
+            1024,
+            1024
+          ],
+          "sha256": "fe66d452c438f35c6cca7a80a3789ab15a2d5781acfcc53a36bb64c9411994fd"
+        }
+      ]
+    },
+    {
+      "id": "Ground048",
+      "name": "Ground 048",
+      "provider": "ambientCG",
+      "source_url": "https://ambientcg.com/a/Ground048",
+      "license": "CC0-1.0",
+      "license_url": "https://docs.ambientcg.com/license/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Placed in the museum; source checks and GPU review passed; Erfan appearance/headset review pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/ambientcg/Ground048/Ground048_2K-JPG.zip",
+          "bytes": 38873290,
+          "sha256": "8219d18b030f1b930002b35e719432997ac6356f7e100d9d5c3474d3a2965272",
+          "download_url": "https://ambientcg.com/get?file=Ground048_2K-JPG.zip"
+        }
+      ],
+      "kind": "material",
+      "authors": [
+        "ambientCG"
+      ],
+      "dimensions_cm": [
+        140,
+        140
+      ],
+      "source_entry": "third_party_assets/museum/ambientcg/Ground048/maps",
+      "runtime_path": "assets/materials/museum/Ground048/material.tres",
+      "tile_size_m": [
+        1.4,
+        1.4
+      ],
+      "godot_measurements": {
+        "id": "Ground048",
+        "kind": "material"
+      },
+      "runtime_sha256": "44bba0e0001f1746e3b74282890465f0f465d946537cf636b0af6d1e399539c4",
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/Ground048-0.jpg",
+          "sha256": "a32a33a5263ed58d044c7b7e21a6d7181488c886461f1d6a0445e731637b3b97",
+          "kind": "actual Godot source GPU render"
+        }
+      ],
+      "runtime_textures": [
+        {
+          "path": "assets/materials/museum/Ground048/albedo.jpg",
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "sha256": "318d8a406a954234f9e8715d74913fcab39d5f736f0a85c18d25b6d437c1a0d1"
+        },
+        {
+          "path": "assets/materials/museum/Ground048/normal.jpg",
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "sha256": "55ecc35cd86e1d6ee484de4aa4999fcc5bc36308ade0863ff08b6cd12d190f7d"
+        },
+        {
+          "path": "assets/materials/museum/Ground048/roughness.jpg",
+          "dimensions_px": [
+            2048,
+            2048
+          ],
+          "sha256": "f4703745b49ca4f6561a38f4fbd64b546c773e3e381f6465827359a7dc486030"
+        }
+      ],
+      "modifications": [
+        "Copied 2K albedo/OpenGL normal/roughness maps; world-triplanar projection at source 1.4 m repeat; normal strength 0.7."
+      ]
+    },
+    {
+      "id": "service_door",
+      "name": "Wood door",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/d3c3eaa5-b570-4d17-a235-b40a24ac78d6/",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-12",
+      "runtime_status": "Retired from runtime after November 14 playtest; original source and historical provenance retained",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/service_door/source_1k.blend",
+          "bytes": 904974,
+          "sha256": "3567dbfacd3debf98fd0b28c919cd88ff6972d73ac3a0ce1bbfa6aaea5f5e7d7",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/26f5961d-7a45-43c2-85ed-6812d0978b05/",
+          "file_id": "26f5961d-7a45-43c2-85ed-6812d0978b05"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Free poly"
+      ],
+      "asset_base_id": "d3c3eaa5-b570-4d17-a235-b40a24ac78d6",
+      "version_id": "a9b05f18-149c-4be2-bec9-ca0ce3be1da3",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "source_entry": "third_party_assets/museum/blenderkit/service_door/source_1k.blend",
+      "runtime_path": "assets/models/museum/service_door/service_door.glb",
+      "dimensions_m": [
+        1.327721118927002,
+        0.1182665079832077,
+        2.359999895095825
+      ],
+      "source_triangles_after_conversion": 1208,
+      "collision_dimensions_m": [
+        1.327721118927002,
+        0.1182665079832077,
+        2.359999895095825
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Separated pinned source leaf/panels/handle from the frame and hinges; closed the authored pose, fitted a 1.30 \u00d7 2.36 m overlapping leaf over the 1.20 m museum aperture, and replaced distressed wood with ivory paint/dark bronze. Runtime supplies the hinge, collision and architectural casing.",
+        "Mirrored raised panels and lever hardware onto the plain rear face for two-sided storage-door detailing; baked normals after reflection."
+      ],
+      "godot_measurements": {
+        "dimensions_m": [
+          1.327721118927,
+          2.35999989509583,
+          0.118266507983208
+        ],
+        "id": "service_door",
+        "kind": "model",
+        "triangles": 1208
+      },
+      "runtime_sha256": "6962bf7c1e266d7896a46b46a0796d32f086b774acf4c481d6e80f7fe735799e",
+      "previews": [
+        {
+          "path": "docs/assets/museum/images/service_door-0.jpg",
+          "sha256": "9ae45b9dcf8c19521a28219b25f6711475a04c92179d9631e62f256b6c00f1bf",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/service_door-1.jpg",
+          "sha256": "8079841315cf79b648a84ee74fbff05dd707864fcfc96d3e83dcfd34038509eb",
+          "kind": "actual Godot source GPU render"
+        },
+        {
+          "path": "docs/assets/museum/images/service_door-2.jpg",
+          "sha256": "c167d2c7234a53a576fdd2281c366915a10d06f5cf5f2e0a9942634a4040c39c",
+          "kind": "actual Godot source GPU render"
+        }
+      ],
+      "runtime_textures": []
+    }
+  ],
+  "version": 1,
+  "acquired_on": "2026-11-12",
+  "license_evidence": [
+    {
+      "path": "third_party_assets/museum/licenses/refinement-blenderkit-2026-11-12.html",
+      "bytes": 96050,
+      "sha256": "272a777ae5ddafdfe476dac6eae54f936394fe957a37e2d8e3acdca501ba631c",
+      "download_url": "https://www.blendkit.com/docs/licenses/"
+    },
+    {
+      "path": "third_party_assets/museum/licenses/refinement-ambientcg-2026-11-12.html",
+      "bytes": 34349,
+      "sha256": "86d690c1384e979c84fcb607c66dcd4802ff75f917a2fbef1658add632d1b11b",
+      "download_url": "https://docs.ambientcg.com/license/"
+    }
+  ]
+}

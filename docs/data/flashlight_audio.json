@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "source": "flashlight_click_on_#1-1792593147736.wav",
+      "source_sha256": "267eae53ba9788c8d163d0145d3117bd358d827489fd49ef24e36f738c6ff47c",
+      "runtime": "assets/audio/events/flashlight_on.wav",
+      "runtime_sha256": "9d799a21a4ed52090134581595fbb5ff20fd99254932861f86423489a7a66507",
+      "seconds": 0.4865,
+      "gain_db": -0.21096007204841516
+    },
+    {
+      "source": "flashlight_click_on_#2-1792593152084.wav",
+      "source_sha256": "a531330b6a88ca03d80830d737720a32cfc358ba3d0431eee865f2030f9539d1",
+      "runtime": "assets/audio/events/flashlight_off.wav",
+      "runtime_sha256": "f898ab2a4cad03a9be1e032f2427d9a821b8b5bcd5b02b1a72ef2fbef3aaa634",
+      "seconds": 0.4865,
+      "gain_db": -4.342575815731461
+    }
+  ],
+  "processing": "Stereo average; attenuation only to -9 dBFS peak; 2 ms in / 20 ms out fades; timing retained. Take 1 on, take 2 off.",
+  "rights": "User-supplied AI-generated audio"
+}

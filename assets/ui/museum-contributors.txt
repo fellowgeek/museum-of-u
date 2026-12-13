@@ -1,0 +1,167 @@
+Blendkit (formerly BlenderKit) · Royalty Free
+
+antoine f
+Venus de Milo sculpture
+
+Artur Gruszka
+Guadeloupe Woman Wood Statue
+
+Eleanie
+Antique Bathing Goddess Statue White • Expressive Female Statue Aged Stone • Stone Seated Female Sculpture • Tiki God Pineapple Top Statue Stone
+
+Famous Statues in Rome by dadadesign
+Canova naiad statue • statue of Vs Jungling • statue of Vs La Nymphe Salmacis
+
+GL3D Gabriela Linhares
+Female Bust Sculpture
+
+ImNoah
+Buddha Concrete Statue
+
+John Martin
+Animated Interior Door
+
+Ken Xie
+Taihu Stone Sculpture
+
+Lucas allvs
+Sad woman statue
+
+Matteo Pascale
+Calathea plant • Monstera plant
+
+Priscila de Melo
+Alba Ceramic Sculptural Objects
+
+Vadim Gubey
+Flashlight
+
+
+ambientCG · CC0 1.0
+
+ambientCG
+Concrete 034 • Ground 048 • Marble 012 • Painted Plaster 017
+
+
+Blendkit · CC0 1.0
+
+3d-render.nl
+European White Birch Bark
+
+Amanpreet Bajwa
+Palm Tree Medium Dense
+
+Blendkit Community
+Ahorn tree
+
+Esparza Rudy
+Southern Magnolia
+
+FortaMesh Moezi
+Marina Bench without Backrest
+
+Nik Kottmann
+Bear Sculpture (Photoscanned) • Sculpture (Photoscanned) • Statue (Photoscanned)
+
+PBRPX
+Rock Mossy Ground
+
+Poly Haven
+Antique Ceramic Vase 01 • Carved Wooden Elephant • Ceramic Vase 02 • Drawer Cabinet • Fern 02 • Fir Tree 01 • Hanging Industrial Lamp • Horse Statue 01 • Industrial Storage Cart • Industrial Wall Lamp • Painted Wooden Sofa • Potted Plant 01 • Potted Plant 04 • Steel Frame Shelves 01 • Tool Cart • Watering Can Metal 01 • Wooden Crate 01 • Wooden Ladder • Wooden Table 03
+
+SaschQuasch a.k.a Pawel Fieduna
+Cardboard Box SQ01
+
+Slinc_HD Janzen
+High grass clump
+
+
+Poly Haven · CC0 1.0
+
+Amal Kumar
+Planter Pot Clay
+
+Charlotte Baglioni
+Concrete Wall 009 • Leafy Grass
+
+Dario Barresi
+Gravelly Sand
+
+Dimitrios Savva
+Slate Floor 02 • Smooth Concrete Floor
+
+Fran Calvente
+Sofa 03
+
+Grzegorz Wronkowski
+Autumn Hill View
+
+Greg Zaal, Jarod Guest
+Kloofendal 48d Partly Cloudy (Pure Sky)
+
+James Ray Cock
+Ceramic Vase 01
+
+James Ray Cock and Jenelle van Heerden
+Vintage Video Camera
+
+Jenelle van Heerden
+Oak Veneer 01
+
+Kuutti Siitonen
+Mid-Century Lounge Chair
+
+PeterM
+Filmstrip Projector 8mm
+
+Rajil Jose Macatangay
+Camera 01
+
+Rico Cilliers
+Marble Bust 01 • Potted Plant 02
+
+Rob Tuytel
+Dead Tree Trunk • Forest Leaves 02 • Tree Stump 01
+
+Sergej Majboroda
+Autumn Park
+
+Ulan Cabanilla
+Industrial Wall Sconce
+
+Vibrant Nordic
+Modern Arm Chair 01
+
+Yann Kervran and Rico Cilliers
+Mantel Clock 01
+
+
+Art Institute of Chicago · Open Access, public domain
+
+William Henry Fox Talbot
+Two Plant Specimens • A Scene in York • The Chess Players
+
+Eadweard Muybridge
+Animal Locomotion, plates 535 and 758
+
+
+Grab3D · CC0 1.0
+
+Grab3D
+Park Bench
+
+
+Godot XR Tools · CC0 1.0
+
+Miodrag Sejic (DigitalN8m4r3)
+VR hand models and poses
+
+
+Exposure Wing
+
+Night Herbarium and the concrete runoff texture were generated for the museum with OpenAI ImageGen. The Meridian sculpture, concrete courts, projection equipment mounts and lighting were built for the museum.
+
+
+Sound
+
+The footsteps, door sounds and flashlight clicks were AI-generated for the museum. The projector slide advance uses the flashlight switch recording. The reflecting pool uses an original synthesized water loop. The outdoor birds use three recordings supplied by Erfan.

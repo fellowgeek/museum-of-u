@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "archive_shelves",
+      "name": "Steel Frame Shelves 01",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/9856c0f5-7f9e-4816-ac55-e5bb9a3ab549/",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/archive_shelves/source.blend",
+          "bytes": 4164554,
+          "sha256": "2807f78f5cb314151113d66ac6356541b19852dd70ba476ecfab29e96513160c",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/0600e9cc-0a51-4522-88e1-44e237defaa9/",
+          "file_id": "0600e9cc-0a51-4522-88e1-44e237defaa9"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "9856c0f5-7f9e-4816-ac55-e5bb9a3ab549",
+      "version_id": "95fbc4c2-cc8a-4245-a125-21eda6470602",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "target_height_m": 2.14,
+      "triangle_budget": 12000,
+      "portable_materials": true,
+      "distribution_conditions": "CC0: commercial use, modification and redistribution permitted.",
+      "source_entry": "third_party_assets/museum/blenderkit/archive_shelves/source.blend",
+      "runtime_path": "assets/models/museum/archive_shelves/archive_shelves.glb",
+      "dimensions_m": [
+        1.0971579551696777,
+        0.502000093460083,
+        2.1399993896484375
+      ],
+      "source_triangles_after_conversion": 4348,
+      "collision_dimensions_m": [
+        1.0971579551696777,
+        0.502000093460083,
+        2.1399993896484375
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Uniformly fitted to 2.14 m tall for the court."
+      ],
+      "runtime_sha256": "ca5f5c241a09613d29231253143a37f68bed8f13c3192877a0b987d65d06f986",
+      "godot": {
+        "dimensions_m": [
+          1.09715795516968,
+          2.13999938964844,
+          0.502000093460083
+        ],
+        "id": "archive_shelves",
+        "kind": "model",
+        "triangles": 4348
+      }
+    },
+    {
+      "id": "drawer_cabinet",
+      "name": "Drawer Cabinet",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/a72c3522-de00-4f16-b157-859eaa4c6816/",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/drawer_cabinet/source.blend",
+          "bytes": 3598691,
+          "sha256": "c2181aa883b7af6f4ffd59e05eff80835328b0672c42403c0eb9476162d4ea99",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/f70c5c3e-234a-4b17-9837-b4c0fa94c2aa/",
+          "file_id": "f70c5c3e-234a-4b17-9837-b4c0fa94c2aa"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "a72c3522-de00-4f16-b157-859eaa4c6816",
+      "version_id": "f4b42dac-c90f-40e7-a7d7-5b711204ba91",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "target_height_m": 1.88,
+      "triangle_budget": 12000,
+      "portable_materials": true,
+      "distribution_conditions": "CC0: commercial use, modification and redistribution permitted.",
+      "source_entry": "third_party_assets/museum/blenderkit/drawer_cabinet/source.blend",
+      "runtime_path": "assets/models/museum/drawer_cabinet/drawer_cabinet.glb",
+      "dimensions_m": [
+        1.1403173208236694,
+        0.48775917291641235,
+        1.8799999952316284
+      ],
+      "source_triangles_after_conversion": 11752,
+      "collision_dimensions_m": [
+        1.1403173208236694,
+        0.48775917291641235,
+        1.8799999952316284
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 12,000-triangle budget; source preserved.",
+        "Uniformly fitted to 1.88 m tall for the court."
+      ],
+      "runtime_sha256": "838917b9b114debfec4ef45704e9ff7e9d081b624167569fd8bc1e37fc3fa6f7",
+      "godot": {
+        "dimensions_m": [
+          1.14031732082367,
+          1.87999999523163,
+          0.487759172916412
+        ],
+        "id": "drawer_cabinet",
+        "kind": "model",
+        "triangles": 11752
+      }
+    },
+    {
+      "id": "tool_cart",
+      "name": "Tool Cart",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/7a24488c-51e5-43b1-be40-fa7a5a2f29cc/",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/tool_cart/source.blend",
+          "bytes": 6496177,
+          "sha256": "ac16931239b7dcd283fd95f057517ff5deddd7677e39984bcd0eb543cd01120f",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/33e4f912-5a62-4c97-b074-9074c1c64113/",
+          "file_id": "33e4f912-5a62-4c97-b074-9074c1c64113"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "7a24488c-51e5-43b1-be40-fa7a5a2f29cc",
+      "version_id": "e18d06e4-3c92-4e33-b5fe-4b49ebf17e93",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "target_height_m": 0.965,
+      "triangle_budget": 18000,
+      "portable_materials": true,
+      "distribution_conditions": "CC0: commercial use, modification and redistribution permitted.",
+      "source_entry": "third_party_assets/museum/blenderkit/tool_cart/source.blend",
+      "runtime_path": "assets/models/museum/tool_cart/tool_cart.glb",
+      "dimensions_m": [
+        1.2737314701080322,
+        0.7540377378463745,
+        0.9650000333786011
+      ],
+      "source_triangles_after_conversion": 17640,
+      "collision_dimensions_m": [
+        1.2737314701080322,
+        0.7540377378463745,
+        0.9650000333786011
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 18,000-triangle budget; source preserved.",
+        "Uniformly fitted to 0.965 m tall for the court."
+      ],
+      "runtime_sha256": "4778acbfa72f654ba956ed1b3c9b948a73f30fae572881e9999a9d614a5a021e",
+      "godot": {
+        "dimensions_m": [
+          1.27373147010803,
+          0.965000033378601,
+          0.754037737846375
+        ],
+        "id": "tool_cart",
+        "kind": "model",
+        "triangles": 17640
+      }
+    },
+    {
+      "id": "storage_cart",
+      "name": "Industrial Storage Cart",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/c9448c66-cbf0-468a-972e-a6d462e454f3/",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/storage_cart/source.blend",
+          "bytes": 6218669,
+          "sha256": "63854bc1257562fec334f1009a2e0175f9ef544813069b5d3133e6abb4c60252",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/f60686a4-93ad-4a33-a409-3a8952de9490/",
+          "file_id": "f60686a4-93ad-4a33-a409-3a8952de9490"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "c9448c66-cbf0-468a-972e-a6d462e454f3",
+      "version_id": "a9bb2cdb-90bf-4713-a84a-2973ca6ecdc8",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "target_height_m": 1.377,
+      "triangle_budget": 16000,
+      "portable_materials": true,
+      "distribution_conditions": "CC0: commercial use, modification and redistribution permitted.",
+      "source_entry": "third_party_assets/museum/blenderkit/storage_cart/source.blend",
+      "runtime_path": "assets/models/museum/storage_cart/storage_cart.glb",
+      "dimensions_m": [
+        1.6029012203216553,
+        1.1024377346038818,
+        1.3769999742507935
+      ],
+      "source_triangles_after_conversion": 15680,
+      "collision_dimensions_m": [
+        1.6029012203216553,
+        1.1024377346038818,
+        1.3769999742507935
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Reduced evaluated mesh to a 16,000-triangle budget; source preserved.",
+        "Uniformly fitted to 1.377 m tall for the court."
+      ],
+      "runtime_sha256": "e7f34514d35a10d0eaa170e8baf06f3ccbe8a8d6e1cfe69b90b35f9715ec9b68",
+      "godot": {
+        "dimensions_m": [
+          1.60290122032166,
+          1.37699997425079,
+          1.10243773460388
+        ],
+        "id": "storage_cart",
+        "kind": "model",
+        "triangles": 15680
+      }
+    },
+    {
+      "id": "wooden_crate",
+      "name": "Wooden Crate 01",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/95fe07b0-20e2-4e4c-8855-c7e420fd44b0/",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/wooden_crate/source.blend",
+          "bytes": 5147996,
+          "sha256": "0ca70ed77c11ed6d3ce2786354e37f6ed41ea1ac93a8aae973529e593520bfae",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/bbd629de-046b-4787-a5f6-04be35977791/",
+          "file_id": "bbd629de-046b-4787-a5f6-04be35977791"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "95fe07b0-20e2-4e4c-8855-c7e420fd44b0",
+      "version_id": "bc3c8bf5-f8a5-40c9-89e8-7f24fbaf2780",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "target_height_m": 0.65,
+      "triangle_budget": 10000,
+      "portable_materials": true,
+      "distribution_conditions": "CC0: commercial use, modification and redistribution permitted.",
+      "source_entry": "third_party_assets/museum/blenderkit/wooden_crate/source.blend",
+      "runtime_path": "assets/models/museum/wooden_crate/wooden_crate.glb",
+      "dimensions_m": [
+        1.5343230962753296,
+        0.7603148221969604,
+        0.6500000357627869
+      ],
+      "source_triangles_after_conversion": 6576,
+      "collision_dimensions_m": [
+        1.5343230962753296,
+        0.7603148221969604,
+        0.6500000357627869
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Uniformly fitted to 0.65 m tall for the court."
+      ],
+      "runtime_sha256": "30cc692dd443bf96c06e9f49ef76284ded5b53e877099bdd51dbc625c8acb398",
+      "godot": {
+        "dimensions_m": [
+          1.53432309627533,
+          0.650000035762787,
+          0.76031482219696
+        ],
+        "id": "wooden_crate",
+        "kind": "model",
+        "triangles": 6576
+      }
+    },
+    {
+      "id": "preparation_table",
+      "name": "Wooden Table 03",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/f400c5a1-8bb7-41a1-9fef-99aa67ea9680/",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/preparation_table/source.blend",
+          "bytes": 3750377,
+          "sha256": "e243efbd535b548834681cda6d69a9abcdce75059806d57bf0bee47e154c5789",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/9c5a5cf8-e5e6-4bb7-8574-a056b76a6c18/",
+          "file_id": "9c5a5cf8-e5e6-4bb7-8574-a056b76a6c18"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "f400c5a1-8bb7-41a1-9fef-99aa67ea9680",
+      "version_id": "91aa1624-058d-4ea2-91c8-ea7e23851201",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "target_height_m": 0.95,
+      "triangle_budget": 14000,
+      "portable_materials": true,
+      "distribution_conditions": "CC0: commercial use, modification and redistribution permitted.",
+      "source_entry": "third_party_assets/museum/blenderkit/preparation_table/source.blend",
+      "runtime_path": "assets/models/museum/preparation_table/preparation_table.glb",
+      "dimensions_m": [
+        1.5185375213623047,
+        0.6428570747375488,
+        0.949999988079071
+      ],
+      "source_triangles_after_conversion": 2298,
+      "collision_dimensions_m": [
+        1.5185375213623047,
+        0.6428570747375488,
+        0.949999988079071
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Uniformly fitted to 0.95 m tall for the court."
+      ],
+      "runtime_sha256": "edcd2ca6bf05bb8bc51005e19f037460f2fbcbc43e277fbb612668584010d480",
+      "godot": {
+        "dimensions_m": [
+          1.5185375213623,
+          0.949999988079071,
+          0.642857074737549
+        ],
+        "id": "preparation_table",
+        "kind": "model",
+        "triangles": 2298
+      }
+    },
+    {
+      "id": "industrial_pendant",
+      "name": "Hanging Industrial Lamp",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/4a8af280-5806-45f6-9b09-afaa925c1fad/",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/industrial_pendant/source.blend",
+          "bytes": 7224085,
+          "sha256": "aabf7e84e6c10c87f1c5509d9fac5d2f7252402328bb67301a8a1c5fbf9888b5",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/d52a83b2-2317-4304-bab6-5c012f58092c/",
+          "file_id": "d52a83b2-2317-4304-bab6-5c012f58092c"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "4a8af280-5806-45f6-9b09-afaa925c1fad",
+      "version_id": "6422df95-dcbc-4fc0-8d5f-61b32bcb58da",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "target_height_m": 0.9,
+      "triangle_budget": 10000,
+      "portable_materials": true,
+      "distribution_conditions": "CC0: commercial use, modification and redistribution permitted.",
+      "source_entry": "third_party_assets/museum/blenderkit/industrial_pendant/source.blend",
+      "runtime_path": "assets/models/museum/industrial_pendant/industrial_pendant.glb",
+      "dimensions_m": [
+        0.3649580180644989,
+        0.3649579584598541,
+        0.9000000357627869
+      ],
+      "source_triangles_after_conversion": 9530,
+      "collision_dimensions_m": [
+        0.3649580180644989,
+        0.3649579584598541,
+        0.9000000357627869
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Rotated 180 degrees around Blender X to correct the source mounting orientation before grounding.",
+        "Uniformly fitted to 0.9 m tall for the court."
+      ],
+      "rotation_x_degrees": 180,
+      "runtime_sha256": "3c9d133ee075b9b8ed226e1420d96ab6cd3d1d496605d6dbcf9e2dd1869f5766",
+      "godot": {
+        "dimensions_m": [
+          0.364958018064499,
+          0.900000035762787,
+          0.364957958459854
+        ],
+        "id": "industrial_pendant",
+        "kind": "model",
+        "triangles": 9530
+      }
+    },
+    {
+      "id": "industrial_wall_lamp",
+      "name": "Industrial Wall Lamp",
+      "provider": "BlenderKit",
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/95b63d06-e83e-4788-ba4b-a310786ce7f0/",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "free": true,
+      "commercial_use": true,
+      "attribution_required": false,
+      "acquired_on": "2026-11-14",
+      "runtime_status": "Source import checked; player appearance confirmation pending",
+      "downloads": [
+        {
+          "path": "third_party_assets/museum/blenderkit/industrial_wall_lamp/source.blend",
+          "bytes": 11069724,
+          "sha256": "3bb12c2198078ffdf23c51bcc1765592a8c2b899711ccef45828edc6389a8a4a",
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/a4eb1813-94f1-4d26-8a7f-ab06c0a62f84/",
+          "file_id": "a4eb1813-94f1-4d26-8a7f-ab06c0a62f84"
+        }
+      ],
+      "kind": "model",
+      "authors": [
+        "Poly Haven "
+      ],
+      "asset_base_id": "95b63d06-e83e-4788-ba4b-a310786ce7f0",
+      "version_id": "aa90c8ef-48ab-4045-bacf-686865a04a20",
+      "catalog_is_free": true,
+      "catalog_license": "cc_zero",
+      "target_height_m": 0.55,
+      "triangle_budget": 10000,
+      "portable_materials": true,
+      "distribution_conditions": "CC0: commercial use, modification and redistribution permitted.",
+      "source_entry": "third_party_assets/museum/blenderkit/industrial_wall_lamp/source.blend",
+      "runtime_path": "assets/models/museum/industrial_wall_lamp/industrial_wall_lamp.glb",
+      "dimensions_m": [
+        0.34985145926475525,
+        0.17959287762641907,
+        0.550000011920929
+      ],
+      "source_triangles_after_conversion": 4446,
+      "collision_dimensions_m": [
+        0.34985145926475525,
+        0.17959287762641907,
+        0.550000011920929
+      ],
+      "modifications": [
+        "Centered on XY and grounded at Blender Z=0; applied transforms; static collision added; GLB export.",
+        "Translated source texture graphs to explicit glTF PBR; preserved color/normal/roughness maps and two-sided alpha-tested foliage.",
+        "Rotated 90 degrees around Blender X to correct the source mounting orientation before grounding.",
+        "Uniformly fitted to 0.55 m tall for the court."
+      ],
+      "rotation_x_degrees": 90,
+      "runtime_sha256": "30482cce92943bf52df1e0a0cfa64906b1659df5b997ca1cb0a1f77f0f7ac3c2",
+      "godot": {
+        "dimensions_m": [
+          0.349851459264755,
+          0.550000011920929,
+          0.179592877626419
+        ],
+        "id": "industrial_wall_lamp",
+        "kind": "model",
+        "triangles": 4446
+      }
+    }
+  ]
+}

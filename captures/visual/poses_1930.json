@@ -1,0 +1,32 @@
+[
+	{
+		"eye": "Vector3(-22.5, 1.6, -22.5)",
+		"name": "low_room",
+		"target": "Vector3(-20.5, 1.45, -18.5)"
+	},
+	{
+		"eye": "Vector3(-22.5, 2.8, 16.5)",
+		"name": "elevated",
+		"target": "Vector3(-20.5, 2.6499999, 20.5)"
+	},
+	{
+		"eye": "Vector3(-19.5, 1.6, -19.5)",
+		"name": "intersection",
+		"target": "Vector3(-17.5, 1.45, -15.5)"
+	},
+	{
+		"eye": "Vector3(9.03, 2.2, 34.5)",
+		"name": "lounge",
+		"target": "Vector3(11.23, 1.4000001, 34.5)"
+	},
+	{
+		"eye": "Vector3(4.5, 1.6, 4.5)",
+		"name": "surfaces",
+		"target": "Vector3(3.1, 1.2, 4.8)"
+	},
+	{
+		"eye": "Vector3(-34, 1.6, -21.9)",
+		"name": "fixtures",
+		"target": "Vector3(-34.5, 3, -22.5)"
+	}
+]

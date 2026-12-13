@@ -1,0 +1,87 @@
+{
+	"audio": {
+		"footsteps": {
+			"gain_db": 0.0,
+			"muted": false
+		},
+		"impacts": {
+			"enabled": true,
+			"gain_db": 0.0,
+			"muted": false
+		},
+		"master": {
+			"gain_db": 0.0,
+			"muted": false
+		},
+		"music": {
+			"gain_db": -13.9794,
+			"muted": false
+		}
+	},
+	"diagnostics": {
+		"bug_capture_enabled": true,
+		"capture_location": "sibling",
+		"overlay_toggle_enabled": true,
+		"overlay_visible": false,
+		"write_manifest": true
+	},
+	"display": {
+		"fps_cap_enabled": true,
+		"height": 1080,
+		"vsync": true,
+		"width": 1920,
+		"window_mode": "project"
+	},
+	"environment": {
+		"fog": {
+			"enabled": true
+		},
+		"ssao": {
+			"enabled": true
+		}
+	},
+	"layout": {
+		"museum_annexes": false,
+		"exposure_wing": false
+	},
+	"lighting": {
+		"shadows_enabled": true
+	},
+	"player": {
+		"camera": {
+			"bob_amplitude": 0.04,
+			"bob_frequency": 2.4,
+			"fov_degrees": 75.0,
+			"invert_y": false,
+			"sensitivity": 0.002
+		},
+		"flashlight": {
+			"initially_on": false
+		},
+		"movement": {
+			"crouch_speed": 1.6,
+			"gravity": 14.0,
+			"jump_velocity": 4.2,
+			"sprint_speed": 4.0,
+			"walk_speed": 2.0
+		},
+		"stamina": {
+			"maximum": 100.0
+		}
+	},
+	"render": {
+		"fxaa": false,
+		"mesh_lod_threshold": 1.0,
+		"msaa": 4,
+		"quality": "high",
+		"scale": 1.0
+	},
+	"schema_version": 2,
+	"ui": {
+		"show_controls_guide": true
+	},
+	"world": {
+		"seed": 1930,
+		"seed_mode": "fixed"
+	}
+}

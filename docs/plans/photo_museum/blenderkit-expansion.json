@@ -1,0 +1,891 @@
+{
+  "checked_on": "2026-11-12",
+  "purpose": "Additional museum candidates; source selection, not runtime validation",
+  "filter": "asset_type:model is_free:true license:cc_zero",
+  "queries": {
+    "tree": {
+      "catalog_matches": 239,
+      "results_inspected": 100
+    },
+    "vase": {
+      "catalog_matches": 32,
+      "results_inspected": 32
+    },
+    "statue": {
+      "catalog_matches": 34,
+      "results_inspected": 34
+    }
+  },
+  "assets": [
+    {
+      "name": "Palm Tree Medium Dense",
+      "category": "tree",
+      "author": "Amanpreet Bajwa",
+      "author_id": 153661,
+      "asset_base_id": "f9c65ca8-8ad7-4b2b-80c1-b3634862da1d",
+      "version_id": "a0afd1bf-1b58-4123-b197-b5f90d239097",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/f9c65ca8-8ad7-4b2b-80c1-b3634862da1d/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Tall palm for a deliberately tropical court. The listing is about 15.3 m tall: scale a selected tree to roughly 3.5-4.5 m and design a clean planter; verify trunk/crown proportions after scaling.",
+      "catalog_dimensions_m": {
+        "x": 7.9512,
+        "y": 8.1125,
+        "z": 15.2858
+      },
+      "catalog_faces": 15851,
+      "catalog_render_faces": 15851,
+      "object_count": 3,
+      "texture_count": 14,
+      "texture_resolution_max": 2048,
+      "preview": {
+        "path": "images/blenderkit-expansion/tree-0.jpg",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/a0afd1bf1b584123b197b5f90d239097/files/thumbnail_3610bf40-b2b2-4748-bf1a-1130dadca6a3.jpg.512x512_q85_crop-%2C.jpg",
+        "bytes": 18811,
+        "sha256": "d808d01f30a37e922e7ab2c87ac2f5f571c89c7987803d92f80f0a930305c723",
+        "credit": "Amanpreet Bajwa / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 609320,
+          "bytes": 25689650,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/60767444-f514-4864-a4cd-9046c74fbcf7/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 609468,
+          "bytes": 5758652,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/509779fc-82d4-4638-8cc6-b878a1d84774/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 609463,
+          "bytes": 20327944,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/c6287f5d-17d3-4771-836f-2d6509f4ab45/"
+        }
+      ]
+    },
+    {
+      "name": "Fir Sapling Medium",
+      "category": "tree",
+      "author": "Poly Haven",
+      "author_id": 118455,
+      "asset_base_id": "1f4bcc68-8fb3-45b1-8e67-f89e72321fa9",
+      "version_id": "6b8490ca-1079-4ee7-b913-a3b7cba7fe78",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/1f4bcc68-8fb3-45b1-8e67-f89e72321fa9/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Evergreen option for a winter or nature-themed court. The preview shows several sizes. Listed render faces are unusually low for the visible foliage; inspect selected variant, instances and actual triangulated geometry before estimating VR cost.",
+      "catalog_dimensions_m": {
+        "x": 2.5802383422851562,
+        "y": 5.27587366104126,
+        "z": 9.086528897285461
+      },
+      "catalog_faces": null,
+      "catalog_render_faces": 1990,
+      "object_count": 24,
+      "texture_count": 9,
+      "texture_resolution_max": 8192,
+      "preview": {
+        "path": "images/blenderkit-expansion/tree-3.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/6b8490ca10794ee7b913a3b7cba7fe78/files/thumbnail_b2db1dc0-6d56-43ae-8bf8-e35aa2eccee4.png.512x512_q85_crop-%2C.png",
+        "bytes": 206363,
+        "sha256": "a1c20007574f9fa8f9ee816a8a4c55e1ab5d0db01f80c1fae0e74166f65f7365",
+        "credit": "Poly Haven / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 250292,
+          "bytes": 858289275,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/7e741b2b-03d9-4e04-b9c7-c0ac1c807b27/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 252686,
+          "bytes": 1931164,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/780714ff-b996-4c3f-a270-c461bc25d22c/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 252685,
+          "bytes": 5508123,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/656ba712-eb41-4d80-89cd-405e36a51d50/"
+        }
+      ]
+    },
+    {
+      "name": "Island Tree 03",
+      "category": "tree",
+      "author": "Poly Haven",
+      "author_id": 118455,
+      "asset_base_id": "b94e8da6-7e01-4b80-b355-7d6fd9ab148f",
+      "version_id": "2ff0f347-e468-4b99-9bce-4ce6a0589c80",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/b94e8da6-7e01-4b80-b355-7d6fd9ab148f/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Low, broad leafy tree on a scanned ground patch. Could work as a bonsai-like exhibit; remove the ground patch deliberately and design a contained planter. Its existing 1.56 m height is a useful compact option.",
+      "catalog_dimensions_m": {
+        "x": 7.690814971923828,
+        "y": 2.692739963531494,
+        "z": 1.563677596859634
+      },
+      "catalog_faces": null,
+      "catalog_render_faces": 15082,
+      "object_count": 8,
+      "texture_count": 10,
+      "texture_resolution_max": 8192,
+      "preview": {
+        "path": "images/blenderkit-expansion/tree-5.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/2ff0f347e4684b999bce4ce6a0589c80/files/thumbnail_5a3c18ff-01bf-44e5-94c3-033f99502491.png.512x512_q85_crop-%2C.png",
+        "bytes": 340316,
+        "sha256": "ac631314d25a97962d129f5fbd5d761929adc286d7703e871e0fa70c9a960002",
+        "credit": "Poly Haven / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 250362,
+          "bytes": 829764027,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/3d9a55e2-3065-44cc-9bf7-8b769c4ced4a/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 252488,
+          "bytes": 6945435,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/3e9206d0-4134-463c-8042-b8f375547cfd/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 252487,
+          "bytes": 22335012,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/feb82806-41c3-4125-9a7e-489c3019b0a3/"
+        }
+      ]
+    },
+    {
+      "name": "Pine Sapling Medium",
+      "category": "tree",
+      "author": "Poly Haven",
+      "author_id": 118455,
+      "asset_base_id": "bd32c83a-d30d-47e0-969d-b8cc12bd1e84",
+      "version_id": "05d144bb-b31f-4f73-8bdd-397e386cb003",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/bd32c83a-d30d-47e0-969d-b8cc12bd1e84/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Another evergreen family. Preview shows multiple forms; the listing bounds cover a tall source. Select a compact individual, apply scale and inspect alpha coverage before use.",
+      "catalog_dimensions_m": {
+        "x": 2.60577392578125,
+        "y": 5.409221410751343,
+        "z": 11.518285632133484
+      },
+      "catalog_faces": null,
+      "catalog_render_faces": 7897,
+      "object_count": 38,
+      "texture_count": 9,
+      "texture_resolution_max": 8192,
+      "preview": {
+        "path": "images/blenderkit-expansion/tree-9.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/05d144bbb31f4f738bdd397e386cb003/files/thumbnail_a85f54e4-f6aa-4da2-b18a-dcccc1d455e1.png.512x512_q85_crop-%2C.png",
+        "bytes": 237045,
+        "sha256": "560a16d0216341fe6c76445c27618fa01c24c70e67a389c0861d853c924f8eb3",
+        "credit": "Poly Haven / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 250495,
+          "bytes": 1010172776,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/74658f5b-f268-41a8-aa9b-a60c50ba9dbd/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 252137,
+          "bytes": 2369801,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/ea26c67d-1e77-43d0-a4b2-c5dba603cd4d/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 252136,
+          "bytes": 6416036,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/05d79cc3-ace2-44a3-9652-829ac38d5695/"
+        }
+      ]
+    },
+    {
+      "name": "Southern Magnolia",
+      "category": "tree",
+      "author": "Esparza Rudy",
+      "author_id": 808968,
+      "asset_base_id": "5cd40b80-c03d-4832-90e1-32dd7e783873",
+      "version_id": "68f5daef-7b7f-4fed-962b-9228713296ff",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/5cd40b80-c03d-4832-90e1-32dd7e783873/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Optimize before use",
+      "review_note": "The strongest upright broadleaf silhouette in this pass, but the listing reports 235,460 render faces and a 16.6 m source. Needs a deliberate smaller-tree treatment, geometry/foliage optimization and LOD review; do not import unchanged as a frequent prop.",
+      "catalog_dimensions_m": {
+        "x": 9.8082,
+        "y": 9.8542,
+        "z": 16.5696
+      },
+      "catalog_faces": 235460,
+      "catalog_render_faces": 235460,
+      "object_count": 2,
+      "texture_count": 18,
+      "texture_resolution_max": 2048,
+      "preview": {
+        "path": "images/blenderkit-expansion/tree-27.jpg",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/68f5daef7b7f4fed962b9228713296ff/files/thumbnail_3d430bf7-516b-41b9-b5a8-d7cf1be893ef.jpg.512x512_q85_crop-%2C.jpg",
+        "bytes": 42485,
+        "sha256": "153e311876d5069e437d605e6452c2076374f4ae3388c91a81cc536465a3f2d3",
+        "credit": "Esparza Rudy / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 824916,
+          "bytes": 10546516,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/38d790f0-5aed-4947-ad6e-4deda9d0d47b/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 827891,
+          "bytes": 10075433,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/60440956-8d8f-4b34-877a-73c909fb9765/"
+        }
+      ]
+    },
+    {
+      "name": "Island Tree 02",
+      "category": "tree",
+      "author": "Poly Haven",
+      "author_id": 118455,
+      "asset_base_id": "0ed7ff81-715c-42bf-b799-a9e650cb5c98",
+      "version_id": "b6803074-9119-4a78-8e14-4552373f12bb",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/0ed7ff81-715c-42bf-b799-a9e650cb5c98/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Imported and placed in the first draft; see docs/assets/museum/draft-additions.json; appearance/headset review pending",
+      "priority": "First review",
+      "review_note": "Leafy, spreading tree with a useful approximately 2.62 m source height. Promising for a sculptural botanical court; the wide canopy and exposed base need a generous reserved footprint and a fitted white planter.",
+      "catalog_dimensions_m": {
+        "x": 5.279996752738953,
+        "y": 2.7202711701393127,
+        "z": 2.6166737843304873
+      },
+      "catalog_faces": null,
+      "catalog_render_faces": 18030,
+      "object_count": 8,
+      "texture_count": 10,
+      "texture_resolution_max": 8192,
+      "preview": {
+        "path": "images/blenderkit-expansion/tree-46.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/b680307491194a788e144552373f12bb/files/thumbnail_d6da6f3d-9390-45d9-b289-05ca1045543d.png.512x512_q85_crop-%2C.png",
+        "bytes": 263147,
+        "sha256": "c94c50046ef6dfab5a54deaf6f64c3f9ef685aba79766a91117d966ea3bb25bb",
+        "credit": "Poly Haven / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 250358,
+          "bytes": 834198057,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/7670a393-be56-458b-887d-1837c677601e/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 252497,
+          "bytes": 7551156,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/d36693d4-b5f4-486b-b7a8-f6ebcc258481/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 252496,
+          "bytes": 23928389,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/d00de497-1bf6-4748-94be-2fce5daebaa8/"
+        }
+      ]
+    },
+    {
+      "name": "Antique Ceramic Vase 01",
+      "category": "vase",
+      "author": "Poly Haven",
+      "author_id": 118455,
+      "asset_base_id": "dec67dba-388e-4e8d-ac23-4c87c63e6249",
+      "version_id": "432b1e90-c2a4-40ba-8449-ecef16972673",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/dec67dba-388e-4e8d-ac23-4c87c63e6249/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "First review",
+      "review_note": "Small blue-and-white ceramic accent. Useful as a curated object on a plinth; its pattern can add one restrained color note without covering a photo wall.",
+      "catalog_dimensions_m": {
+        "x": 0.255,
+        "y": 0.255,
+        "z": 0.4396
+      },
+      "catalog_faces": null,
+      "catalog_render_faces": 4704,
+      "object_count": 1,
+      "texture_count": 4,
+      "texture_resolution_max": 8192,
+      "preview": {
+        "path": "images/blenderkit-expansion/vase-7.jpg",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/432b1e90c2a440ba8449ecef16972673/files/thumbnail_15f97338-1ed0-4b76-a189-1bc2ea1fa279.jpg.512x512_q85_crop-%2C.jpg",
+        "bytes": 28231,
+        "sha256": "2a415bd17b3d02fb6bf7c88ad87dea88d474a4793fbfb0064b1aa62f6aef2d96",
+        "credit": "Poly Haven / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 1656736,
+          "bytes": 15056109,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/1d6f1d83-b268-4c25-b835-54e458ba85e0/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 1656740,
+          "bytes": 2258982,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/8f1c067d-d1e4-4659-8df0-5537ea8786ce/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 1656739,
+          "bytes": 6734746,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/73d83f90-03b5-47a4-bb48-53cdf1f82cf8/"
+        }
+      ]
+    },
+    {
+      "name": "Tall Vase",
+      "category": "vase",
+      "author": "Seatla Morake",
+      "author_id": 155705,
+      "asset_base_id": "1f0ef183-d617-49d2-9620-7ebee917db76",
+      "version_id": "332dce24-68da-45f6-a09a-f7dd4f9c9894",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/1f0ef183-d617-49d2-9620-7ebee917db76/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Tall green-glazed vessel with a clear silhouette. More visually assertive than the white architecture; use one in a sculpture bay, not a repeated corridor decoration.",
+      "catalog_dimensions_m": {
+        "x": 0.6905,
+        "y": 0.6905,
+        "z": 1.3027
+      },
+      "catalog_faces": 2146,
+      "catalog_render_faces": 34336,
+      "object_count": 2,
+      "texture_count": 0,
+      "texture_resolution_max": null,
+      "preview": {
+        "path": "images/blenderkit-expansion/vase-10.jpg",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/332dce2468da45f6a09af7dd4f9c9894/files/thumbnail_f9756922-f792-41bd-b116-bc1090939dfe.jpg.512x512_q85_crop-%2C.jpg",
+        "bytes": 16259,
+        "sha256": "081b8b35199e4f9e1b831d8f469097d32f17ee60399d93449de38c9811579eae",
+        "credit": "Seatla Morake / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 1523137,
+          "bytes": 172409,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/7bf6604e-07f9-41af-886d-fcfe1603a95a/"
+        }
+      ]
+    },
+    {
+      "name": "Small Marble Vase",
+      "category": "vase",
+      "author": "Seatla Morake",
+      "author_id": 155705,
+      "asset_base_id": "ae835537-0b62-4705-9fb7-bb75ca2d2089",
+      "version_id": "e127765e-4f82-4043-b13b-a83a7e921df9",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/ae835537-0b62-4705-9fb7-bb75ca2d2089/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Small warm brown marble vessel. A darker material counterpoint; it is not a replacement for the pale architectural marble.",
+      "catalog_dimensions_m": {
+        "x": 0.177,
+        "y": 0.177,
+        "z": 0.2003
+      },
+      "catalog_faces": 2178,
+      "catalog_render_faces": 34848,
+      "object_count": 2,
+      "texture_count": 4,
+      "texture_resolution_max": 2048,
+      "preview": {
+        "path": "images/blenderkit-expansion/vase-20.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/e127765e4f824043b13ba83a7e921df9/files/thumbnail_b27d5f80-ceb3-40ab-b646-2886556a4ce7.png.512x512_q85_crop-%2C.png",
+        "bytes": 172545,
+        "sha256": "0997a2f1773ab756e82feb217c68cf2c511c9481e4f63e5612e02d75d4fc568a",
+        "credit": "Seatla Morake / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 86127,
+          "bytes": 30885437,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/8dd7795b-128d-45a7-b919-8434ff7bb0f1/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 315046,
+          "bytes": 1158584,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/eb2f864f-2ba9-407d-aba5-35f255ee7d47/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 315045,
+          "bytes": 4062667,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/7f3e1fcc-7ab0-4b4b-b6ef-a9547c043abd/"
+        }
+      ]
+    },
+    {
+      "name": "Pair of decorative vases",
+      "category": "vase",
+      "author": "Flareworks Studio",
+      "author_id": 272522,
+      "asset_base_id": "c38b4c4a-a319-4c29-819e-40fc173dabcf",
+      "version_id": "67e59b8e-771f-4fba-997d-3875ae8c2088",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/c38b4c4a-a319-4c29-819e-40fc173dabcf/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Imported and placed in the first draft; see docs/assets/museum/draft-additions.json; appearance/headset review pending",
+      "priority": "First review",
+      "review_note": "Two white sculptural vases with open horizontal ribs. Strong fit for the clean museum palette; inspect interior/back surfaces and collision. Decide whether to separate them into two reusable props.",
+      "catalog_dimensions_m": {
+        "x": 0.3805,
+        "y": 0.7542,
+        "z": 0.7
+      },
+      "catalog_faces": 7936,
+      "catalog_render_faces": 7936,
+      "object_count": 1,
+      "texture_count": 3,
+      "texture_resolution_max": 2048,
+      "preview": {
+        "path": "images/blenderkit-expansion/vase-27.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/67e59b8e771f4fba997d3875ae8c2088/files/thumbnail_d2d0b59b-5750-4cfb-a2c7-08b4046721a9.png.512x512_q85_crop-%2C.png",
+        "bytes": 99760,
+        "sha256": "a98513ed40647d17d8b5d58c3b0e61f1f132010cd2083898064c226f41cc3032",
+        "credit": "Flareworks Studio / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 1645366,
+          "bytes": 13059195,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/59a1e163-f09f-4c44-9605-a2c1b86c3d80/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 1645368,
+          "bytes": 1382603,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/ef8997c5-4fc3-436c-8848-3d21d1b879a3/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 1645367,
+          "bytes": 4102770,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/dc45e3d0-e9a3-4343-ac0d-413558b48bf2/"
+        }
+      ]
+    },
+    {
+      "name": "Horse Statue 01",
+      "category": "statue",
+      "author": "Poly Haven",
+      "author_id": 118455,
+      "asset_base_id": "953a5b75-6bef-4c80-9371-9d99a4aa9122",
+      "version_id": "d05a9a74-aeac-40cb-a8b0-f0a9ecd0c243",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/953a5b75-6bef-4c80-9371-9d99a4aa9122/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "First review",
+      "review_note": "White horse sculpture that fits the pale palette. The source is only about 22 cm tall: use a small plinth or inspect geometry/texture detail before enlarging it.",
+      "catalog_dimensions_m": {
+        "x": 0.09166263742372394,
+        "y": 0.10779086500406265,
+        "z": 0.21997890953571186
+      },
+      "catalog_faces": null,
+      "catalog_render_faces": 11219,
+      "object_count": 1,
+      "texture_count": 6,
+      "texture_resolution_max": 8192,
+      "preview": {
+        "path": "images/blenderkit-expansion/statue-1.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/d05a9a74aeac40cba8b0f0a9ecd0c243/files/thumbnail_a91fbdef-f630-4693-be03-493e16e109af.png.512x512_q85_crop-%2C.png",
+        "bytes": 167902,
+        "sha256": "4524a463289cd0b3c362430eecb7fcd3e7b49a655850b40d1bc51af170fc1dd2",
+        "credit": "Poly Haven / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 1475570,
+          "bytes": 60417682,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/451346cc-a9ba-4c77-a32c-ec8f5586281a/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 1475578,
+          "bytes": 4042247,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/2048d8c5-d580-4eb9-b9a7-48d18c1a14e5/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 1475576,
+          "bytes": 12552435,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/6d484592-04d0-44a7-b010-93620a352a8c/"
+        }
+      ]
+    },
+    {
+      "name": "Bull Head",
+      "category": "statue",
+      "author": "Poly Haven",
+      "author_id": 118455,
+      "asset_base_id": "b5292b3a-ce6d-4721-8cd7-f214f62e7889",
+      "version_id": "95145751-ba9a-4c60-b991-0cbb756659c6",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/b5292b3a-ce6d-4721-8cd7-f214f62e7889/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Dark bronze bull head as a small contrasting exhibit. Preserve metallic response under neutral gallery lighting; do not multiply bright specular highlights near photographs.",
+      "catalog_dimensions_m": {
+        "x": 0.3063598871231079,
+        "y": 0.2807491421699524,
+        "z": 0.43300686348811723
+      },
+      "catalog_faces": null,
+      "catalog_render_faces": 8637,
+      "object_count": 1,
+      "texture_count": 4,
+      "texture_resolution_max": 8192,
+      "preview": {
+        "path": "images/blenderkit-expansion/statue-2.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/95145751ba9a4c60b9910cbb756659c6/files/thumbnail_03a94bf1-8d7a-4e17-8b20-e38ac53d279e.png.512x512_q85_crop-%2C.png",
+        "bytes": 184644,
+        "sha256": "2171c4c432cc65bb1b09194fab44a7454755274d776ea8b5e321ccbc1697422f",
+        "credit": "Poly Haven / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 624257,
+          "bytes": 130742719,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/b7fccc45-3e13-40b5-946d-f26bb20cea5c/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 629468,
+          "bytes": 5778892,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/8c8f6b82-13ae-4e45-9767-6a907a66d169/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 629466,
+          "bytes": 20330395,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/89c811c6-dd82-45c6-bb6e-12f0e6b88697/"
+        }
+      ]
+    },
+    {
+      "name": "Sculpture (Photoscanned)",
+      "category": "statue",
+      "author": "Nik Kottmann",
+      "author_id": 29412,
+      "asset_base_id": "72966943-0918-4f3a-ba1b-95d1eb02e674",
+      "version_id": "ab067818-416b-4b91-8afe-6715aa05e08e",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/72966943-0918-4f3a-ba1b-95d1eb02e674/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Weathered geometric stone figure, about 1.33 m tall. A compact abstract alternative to the existing figurative statue; its aged texture is an aesthetic choice, not the clean-white baseline.",
+      "catalog_dimensions_m": {
+        "x": 0.7962,
+        "y": 0.7942,
+        "z": 1.3293
+      },
+      "catalog_faces": 4733,
+      "catalog_render_faces": 4733,
+      "object_count": 1,
+      "texture_count": 0,
+      "texture_resolution_max": null,
+      "preview": {
+        "path": "images/blenderkit-expansion/statue-14.jpg",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/ab067818416b4b918afe6715aa05e08e/files/thumbnail_62ae6c6e-1233-4f0a-9807-5271c4f9ff2d.jpg.512x512_q85_crop-%2C.jpg",
+        "bytes": 25436,
+        "sha256": "528106a5565e987dda62dbdf855e38cf71567d91197b00ea4e16b51fe434e358",
+        "credit": "Nik Kottmann / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 1668803,
+          "bytes": 17999942,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/2e8fd1e1-17fd-4730-82d0-1234f778fd5d/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 1668806,
+          "bytes": 734926,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/838753cf-6ff9-449d-9667-33da54c79d0d/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 1668805,
+          "bytes": 1964369,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/4b5b1d4d-bf6d-4fda-a5df-54a0b539fbb6/"
+        }
+      ]
+    },
+    {
+      "name": "Woman Sculptire",
+      "category": "statue",
+      "author": "Seatla Morake",
+      "author_id": 155705,
+      "asset_base_id": "ecc8b968-db81-498e-b36e-ccbcfc3c41dd",
+      "version_id": "2214d31e-7354-4a4e-9049-ec111953c2c8",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/ecc8b968-db81-498e-b36e-ccbcfc3c41dd/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "Small bronze figurative torso. A classical fine-art display candidate; source is about 19 cm tall and needs scale/detail review before any major enlargement.",
+      "catalog_dimensions_m": {
+        "x": 0.1241,
+        "y": 0.1241,
+        "z": 0.1857
+      },
+      "catalog_faces": 3001,
+      "catalog_render_faces": 48016,
+      "object_count": 3,
+      "texture_count": 1,
+      "texture_resolution_max": 4096,
+      "preview": {
+        "path": "images/blenderkit-expansion/statue-23.png",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/2214d31e73544a4e9049ec111953c2c8/files/thumbnail_63a23c50-b7c4-4fc3-90a8-29d5d4e91bcc.png.512x512_q85_crop-%2C.png",
+        "bytes": 233304,
+        "sha256": "2c428b4edadbbe6f66890087f0447923663961a2e7dd63452004898beb8afaa4",
+        "credit": "Seatla Morake / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 1629052,
+          "bytes": 10138543,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/2fc2e658-6b90-40f7-b311-363858e7dd31/"
+        },
+        {
+          "type": "resolution_1K",
+          "id": 1629055,
+          "bytes": 514459,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/76b68af8-31b8-4673-8222-43211589fbf3/"
+        },
+        {
+          "type": "resolution_2K",
+          "id": 1629054,
+          "bytes": 1271760,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/347877c9-7695-4c14-9e84-0cc0027cd4b4/"
+        }
+      ]
+    },
+    {
+      "name": "Generic Sculpture",
+      "category": "statue",
+      "author": "Seatla Morake",
+      "author_id": 155705,
+      "asset_base_id": "7f93f3e5-959b-4b14-af66-5ec70dfb4f2b",
+      "version_id": "8212ca66-d18f-4e2e-b48c-7da7561addee",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/7f93f3e5-959b-4b14-af66-5ec70dfb4f2b/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "First review",
+      "review_note": "Abstract paired-figure sculpture with a sweeping silhouette. Consider a restrained metal or pale finish after selection; it is a small tabletop source, not a ready life-size landmark.",
+      "catalog_dimensions_m": {
+        "x": 0.1784,
+        "y": 0.0869,
+        "z": 0.229
+      },
+      "catalog_faces": 1155,
+      "catalog_render_faces": 18480,
+      "object_count": 3,
+      "texture_count": 0,
+      "texture_resolution_max": null,
+      "preview": {
+        "path": "images/blenderkit-expansion/statue-24.jpg",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/8212ca66d18f4e2eb48c7da7561addee/files/thumbnail_6311f4bd-2185-44ec-8a83-03d7cd5d6ada.jpg.512x512_q85_crop-%2C.jpg",
+        "bytes": 19989,
+        "sha256": "19e326be8d4a6d5bf2a1ebd1fd9ff7e43b4405d886827f795d3b5baad50ec620",
+        "credit": "Seatla Morake / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 1517252,
+          "bytes": 127751,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/bc7d3ad6-b543-4845-a76e-acca38501b83/"
+        }
+      ]
+    },
+    {
+      "name": "Nude Female Bust Sculpture",
+      "category": "statue",
+      "author": "Seatla Morake",
+      "author_id": 155705,
+      "asset_base_id": "c44471fe-7e5b-448f-b6d9-44740f8be38e",
+      "version_id": "062724b6-0dab-4b77-893a-86b7ed6100b1",
+      "version_number": 1,
+      "source_url": "https://www.blendkit.com/asset-gallery-detail/c44471fe-7e5b-448f-b6d9-44740f8be38e/",
+      "checked_on": "2026-11-12",
+      "isFree": true,
+      "catalog_license": "cc_zero",
+      "license": "CC0-1.0",
+      "license_url": "https://www.blendkit.com/docs/licenses/",
+      "commercial_use": true,
+      "attribution_required": false,
+      "status": "Preview and metadata only; model not downloaded or imported",
+      "priority": "Alternate",
+      "review_note": "White figurative bust with gold/crackle accents, suitable for a plinth collection. Review whether the decorative finish suits the museum; a neutral material variant would be an explicit later adaptation.",
+      "catalog_dimensions_m": {
+        "x": 0.1822,
+        "y": 0.1145,
+        "z": 0.2401
+      },
+      "catalog_faces": 9285,
+      "catalog_render_faces": 33165,
+      "object_count": 5,
+      "texture_count": 1,
+      "texture_resolution_max": 512,
+      "preview": {
+        "path": "images/blenderkit-expansion/statue-28.jpg",
+        "source_url": "https://public.blenderkit.com/thumbnails/assets/062724b60dab4b77893a86b7ed6100b1/files/thumbnail_55222644-5ffa-4478-b7b2-ecd3694f657e.png.512x512_q85_crop-%2C.jpg",
+        "bytes": 25656,
+        "sha256": "8454956cc26fbc6d9adfe0595dbe3f12854ec78d4ef468ff9d3bd4c37dcfc9b4",
+        "credit": "Seatla Morake / BlenderKit marketplace preview"
+      },
+      "available_files": [
+        {
+          "type": "blend",
+          "id": 1403300,
+          "bytes": 776542,
+          "download_endpoint": "https://www.blenderkit.com/api/v1/downloads/ce85f936-a93d-45b3-a641-d9e32ddff6f8/"
+        }
+      ]
+    }
+  ]
+}
